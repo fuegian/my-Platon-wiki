@@ -1,0 +1,11 @@
+# Configuración local de herramientas (no es parte del contenido del proyecto)
+.claude/
+
+# Estado local de la ventana de Obsidian (no aporta nada al compartir)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Basura del sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
