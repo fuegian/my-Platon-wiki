@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, retorica, mileto]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Mileto"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Aspasia_de_Mileto"
 # Aspasia
 
 ## Biografía
-Aspasia de Mileto, compañera de [[pericles|Pericles]] desde aproximadamente 445 a.C. hasta
+Aspasia de [[mileto|Mileto]], compañera de [[pericles|Pericles]] desde aproximadamente 445 a.C. hasta
 la muerte de este en 429 a.C. Mujer de origen extranjero (metics, no ciudadana ateniense),
 célebre en su época y en la posterior por su inteligencia y su dominio de la retórica;
 fuentes antiguas (Platón, Jenofonte, Esquines de Esfeto) le atribuyen un papel en la
@@ -35,4 +35,4 @@ género (la oratoria pública) del que las mujeres estaban excluidas, o como par
 paródico del diálogo hacia el género del *epitáphios lógos*.
 
 ## Relacionados
-- [[menexeno-(dialogo)]], [[pericles]], [[socrates]], [[gorgias-(dialogo)]]
+- [[menexeno-(dialogo)]], [[pericles]], [[socrates]], [[gorgias-(dialogo)]], [[mileto]]

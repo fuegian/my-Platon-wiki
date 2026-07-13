@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, sofistica, aporetico, temprano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "363a–376c"
 fecha_dramatica: "incierta"
@@ -50,3 +50,6 @@ dos acepta pero que tampoco logran refutar.
 - [[laques-(dialogo)]], [[protagoras-(dialogo)]] (comparten el problema de la voluntariedad del mal y la
   relación entre virtud y conocimiento)
 - [[hipias]], [[eudico]], [[andreia]]
+- [[sophia]]
+- [[sofistica]]
+- [[elide]]

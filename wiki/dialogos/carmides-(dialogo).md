@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, definicion, aporetico, temprano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "153a–176d"
 fecha_dramatica: "c. 429 a.C. (poco después de la batalla de Potidea)"
@@ -56,3 +56,5 @@ socrático.
 - [[lisis-(dialogo)]], [[laques-(dialogo)]] (mismo patrón aporético)
 - [[protagoras-(dialogo)]] (comparte los personajes Critias y Cármides, dramáticamente anterior)
 - [[carmides]], [[critias]], [[sophrosyne]], [[delfos]], [[los-treinta-tiranos]]
+- [[kalon]]
+- [[atenas]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, sofista]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 465 a.C."
 muerte:
 lugar_nacimiento: "Ceos"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Pr%C3%B3dico_de_Ceos"
 # Pródico
 
 ## Biografía
-Sofista griego de la isla de Ceos (c. 465 a.C. - fecha de muerte incierta), compatriota del
+Sofista griego de la isla de [[ceos|Ceos]] (c. 465 a.C. - fecha de muerte incierta), compatriota del
 poeta Simónides. Célebre por su atención minuciosa a la distinción precisa entre sinónimos
 (orthótes onomáton), un antecedente del interés socrático-platónico por la exactitud
 conceptual. Sócrates alude en varios diálogos platónicos (no solo en este volumen) a haber
@@ -33,4 +33,4 @@ ironía cortés, llamándose a sí mismo "discípulo" suyo (341a) mientras usa s
 para desmontar la crítica de Protágoras al poema de Simónides.
 
 ## Relacionados
-- [[protagoras]], [[hipias]], [[socrates]], [[sofistica]]
+- [[protagoras]], [[hipias]], [[socrates]], [[sofistica]], [[ceos]]

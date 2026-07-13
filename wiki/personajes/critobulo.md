@@ -2,7 +2,7 @@
 type: personaje
 tags: [personaje-mudo]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas (demo de Alopece)"
@@ -27,4 +27,4 @@ Personaje mudo en los tres diálogos: nunca interviene con voz propia; funciona 
 objeto de la preocupación paterna de Critón por la educación de la siguiente generación.
 
 ## Relacionados
-- [[criton]], [[apologia-de-socrates-(dialogo)]], [[eutidemo-(dialogo)]], [[fedon-(dialogo)]]
+- [[criton]], [[apologia-de-socrates-(dialogo)]], [[eutidemo-(dialogo)]], [[fedon-(dialogo)]], [[atenas]]

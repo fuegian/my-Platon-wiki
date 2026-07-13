@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, amigo-de-socrates]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas (demo de Alopece)"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Critón"
 # Critón
 
 ## Biografía
-Ateniense del demo de Alopece, del mismo grupo de edad que Sócrates y amigo suyo de toda
+Ateniense del demo de [[atenas|Alopece]], del mismo grupo de edad que Sócrates y amigo suyo de toda
 la vida ([[criton-(dialogo)|Critón]] 44b). Hombre acomodado, dispuesto a costear el rescate o la fuga
 de Sócrates de la prisión. Es también, junto con [[critobulo|Critóbulo su hijo]] y
 [[apolodoro|Apolodoro]], uno de los que se ofrecen como fiadores para pagar la multa que
@@ -42,4 +42,4 @@ Sócrates, más que por un argumento filosófico articulado. Cede ante el razona
 [[prosopopeya-de-las-leyes|la prosopopeya de las Leyes]] sin oponer una réplica sólida.
 
 ## Relacionados
-- [[socrates]], [[apologia-de-socrates-(dialogo)]], [[prosopopeya-de-las-leyes]]
+- [[socrates]], [[apologia-de-socrates-(dialogo)]], [[prosopopeya-de-las-leyes]], [[atenas]]

@@ -2,7 +2,7 @@
 type: dialogo
 tags: [cosmologia, demiurgo, alma, fisica]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VI - Madrid, Gredos - 1992.pdf]]"
 stephanus: "17a–92c"
 fecha_dramatica: "continuación de una reunión del día anterior sobre la ciudad ideal"
@@ -121,3 +121,7 @@ enfermedad.
   la Atenas primigenia y el hundimiento de la Atlántida)
 - [[timeo-de-locros]], [[critias-el-viejo]], [[hermocrates]], [[demiurgo]], [[khora]],
   [[ananke]], [[eikos-logos]], [[triparticion-del-alma]]
+- [[el-argumento-cosmologico-de-leyes-x]], [[la-aporia-de-las-formas-de-cosas-viles]]
+- [[eidos]], [[la-educacion-matematica-universal]], [[peras-apeiron]]
+- [[locros]], [[siracusa]]
+- [[atlantida]], [[mito-del-ciclo-cosmico]]

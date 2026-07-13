@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor-principal, historico]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "469 a.C."
 muerte: "399 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/S%C3%B3crates"
 # Sócrates
 
 ## Biografía
-Filósofo ateniense (c. 469-399 a.C.), hijo del escultor Sofronisco y de la partera
+Filósofo [[atenas|ateniense]] (c. 469-399 a.C.), hijo del escultor Sofronisco y de la partera
 Fenáreta. No dejó nada escrito; su pensamiento se conoce sobre todo a través de los
 diálogos de Platón y los escritos de Jenofonte. Sirvió como hoplita en la Guerra del
 Peloponeso (Potidea, Delión, Anfípolis) y fue miembro del Consejo de los Quinientos.
@@ -125,6 +125,13 @@ característica: la ironía, el *daimonion* que lo detiene en momentos clave (ve
 [[daimon]]), y la serenidad ante la muerte que dramatiza en el propio Fedón lo que
 predicaba desde la Apología.
 
+Es también quien traza, en primera persona y en tres momentos sucesivos del corpus, la
+distinción entre [[episteme|conocimiento (episteme)]] y opinión (*doxa*): la formulación
+binaria del Menón (96d-100c, con la imagen de las estatuas de Dédalo), la jerarquía de
+cuatro grados de República (476e-480a, 509d-511e — [[el-simil-de-la-linea-dividida]]), y el
+examen técnico y finalmente aporético del Teeteto (151d-210d) sobre qué "logos" ata la
+opinión verdadera para convertirla en saber.
+
 ## Relacionados
 - [[criton]], [[critias]], [[protagoras]], [[hipias]], [[querefonte]],
   [[meleto]], [[arete]], [[sophia]], [[gorgias]], [[calicles]], [[menon]], [[cratilo]],
@@ -132,4 +139,4 @@ predicaba desde la Apología.
   [[daimon]], [[glaucon]], [[adimanto]], [[trasimaco]], [[triparticion-del-alma]],
   [[parmenides]], [[teeteto]], [[mayeutica]], [[extranjero-de-elea]], [[protarco]],
   [[timeo-de-locros]], [[critias-el-viejo]], [[demiurgo]], [[alcibiades]], [[teages]],
-  [[clitofonte]], [[daimon]]
+  [[clitofonte]], [[daimon]], [[atenas]], [[episteme]]

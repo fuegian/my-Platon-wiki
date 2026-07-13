@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, narrador, discipulo-de-socrates]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Falero"
@@ -12,7 +12,7 @@ wikipedia:
 # Apolodoro
 
 ## Biografía
-Ateniense del demo de Falero, discípulo apasionado y devoto de Sócrates, apodado "el
+Ateniense del demo de [[atenas|Falero]], discípulo apasionado y devoto de Sócrates, apodado "el
 blando" (posible traducción alternativa: "el maniático" — hay debate filológico sobre el
 término griego exacto, según notas de la edición Gredos). Fuente: los propios diálogos.
 
@@ -33,4 +33,4 @@ muerte, y cuya insistencia en la exactitud del relato (verificado con el propio 
 autoriza la fiabilidad narrativa del Banquete.
 
 ## Relacionados
-- [[socrates]], [[aristodemo]], [[fedon-(dialogo)]], [[banquete-(dialogo)]]
+- [[socrates]], [[aristodemo]], [[fedon-(dialogo)]], [[banquete-(dialogo)]], [[atenas]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, tirano, siracusano]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento: "c. 432 a.C."
 muerte: "367 a.C."
 lugar_nacimiento: "Siracusa"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Dionisio_I_de_Siracusa"
 # Dionisio I de Siracusa
 
 ## Biografía
-Tirano de Siracusa (c. 432-367 a.C.), fundador de la dinastía dionisia; llegó al poder
+Tirano de [[siracusa|Siracusa]] (c. 432-367 a.C.), fundador de la dinastía dionisia; llegó al poder
 tras ser nombrado "dictador con plenos poderes" (junto a Hiparino) para defender Sicilia
 de Cartago. Padre de [[dionisio-ii|Dionisio II]]. Recibió a Platón en su primer viaje a
 Sicilia (~388 a.C.), del que este salió disgustado por el estilo de vida cortesano.
@@ -31,4 +31,4 @@ sucesión (en la persona de su hijo) Platón esperó, sin éxito, poder filosóf
 reformar.
 
 ## Relacionados
-- [[dionisio-ii]], [[dion]], [[carta-vii-(carta)]], [[carta-viii-(carta)]]
+- [[dionisio-ii]], [[dion]], [[carta-vii-(carta)]], [[carta-viii-(carta)]], [[siracusa]]

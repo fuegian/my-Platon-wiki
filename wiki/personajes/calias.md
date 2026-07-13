@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, anfitrion]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Calias_(hijo_de_Hip%C3%B3nico)"
 # Calias
 
 ## Biografía
-Ateniense riquísimo, hijo de Hipónico, célebre por gastar fortunas en pagar a los sofistas
+[[atenas|Ateniense]] riquísimo, hijo de Hipónico, célebre por gastar fortunas en pagar a los sofistas
 que se alojaban en su casa. Su madre había estado casada antes con Pericles.
 [[carmides|Cármides]] era su medio hermano por parte de madre. Fuente: notas de
 la edición Gredos y Wikipedia.
@@ -34,4 +34,4 @@ partido a favor de Protágoras en la disputa sobre el formato del diálogo (336b
 
 ## Relacionados
 - [[protagoras]], [[hipias]], [[prodico]], [[carmides]], [[alcibiades]], [[hermogenes]],
-  [[cratilo-(dialogo)]]
+  [[cratilo-(dialogo)]], [[atenas]]

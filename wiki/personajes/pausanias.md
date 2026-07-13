@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, amante-de-agaton]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Pausanias
 
 ## Biografía
-Ateniense, amante de [[agaton|Agatón]] desde la juventud de este (relación estable y de
+[[atenas|Ateniense]], amante de [[agaton|Agatón]] desde la juventud de este (relación estable y de
 larga duración, según fuentes externas al diálogo). Fuente: el propio diálogo.
 
 ## Apariciones
@@ -30,4 +30,4 @@ criticada implícitamente por el discurso posterior de Sócrates/Diotima, que no
 tipos de Eros sino grados de un mismo impulso (ver [[la-escalera-del-amor]]).
 
 ## Relacionados
-- [[agaton]], [[eriximaco]], [[eros]], [[banquete-(dialogo)]]
+- [[agaton]], [[eriximaco]], [[eros]], [[banquete-(dialogo)]], [[atenas]]

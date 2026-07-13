@@ -2,7 +2,7 @@
 type: carta
 tags: [siracusa, aliento-politico]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "320a–321c"
 destinatario: "Dión"
@@ -31,3 +31,4 @@ también un "aire retórico" impropio, probablemente composición epistolar tard
 
 ## Relacionados
 - [[carta-vii-(carta)]], [[dion]], [[dionisio-ii]]
+- [[siracusa]]

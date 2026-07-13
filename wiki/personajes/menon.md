@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, tesalia]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte: "401/400 a.C. (expedición de Ciro el Joven — dato histórico externo)"
 lugar_nacimiento: "Larisa, Tesalia"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Men%C3%B3n_(militar)"
 # Menón
 
 ## Biografía
-Joven noble tesalio de Larisa, de la familia de los Alévadas (que adoptaron actitud
+Joven noble tesalio de [[larisa|Larisa]], de la familia de los Alévadas (que adoptaron actitud
 pro-persa durante la invasión de Jerjes, Heródoto VII 172-174); "huésped hereditario del Gran
 Rey" persa ([[menon-(dialogo)|Menón]] 78d). Discípulo y admirador de [[gorgias|Gorgias]], que
 enseñó con gran éxito en Tesalia. Históricamente, según fuentes externas al diálogo, murió
@@ -39,4 +39,4 @@ bien.
 
 ## Relacionados
 - [[socrates]], [[gorgias]], [[anito]], [[paradoja-de-menon]],
-  [[demostracion-de-la-anamnesis-con-el-esclavo]], [[arete]]
+  [[demostracion-de-la-anamnesis-con-el-esclavo]], [[arete]], [[larisa]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, orador, rival-de-platon]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "436 a.C."
 muerte: "338 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Is%C3%B3crates"
 # Isócrates
 
 ## Biografía
-Orador y educador ateniense (436-338 a.C.), fundador de una influyente escuela de
+Orador y educador [[atenas|ateniense]] (436-338 a.C.), fundador de una influyente escuela de
 retórica rival, en cierto sentido, de la Academia platónica; discípulo, según la tradición,
 de Gorgias y de Sócrates. Fuente: Wikipedia.
 
@@ -30,4 +30,4 @@ distinguir, una última vez, entre la retórica de mero adorno y una retórica c
 alcanzar "cierta filosofía" (ver [[critica-a-la-retorica-sin-dialectica]]).
 
 ## Relacionados
-- [[fedro-(dialogo)]], [[lisias]], [[critica-a-la-retorica-sin-dialectica]]
+- [[fedro-(dialogo)]], [[lisias]], [[critica-a-la-retorica-sin-dialectica]], [[atenas]]

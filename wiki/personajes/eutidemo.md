@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, sofista, eristica]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Quíos (exiliado luego a Turios)"
@@ -12,7 +12,7 @@ wikipedia:
 # Eutidemo
 
 ## Biografía
-Sofista itinerante originario de Quíos, exiliado (junto con su hermano
+Sofista itinerante originario de [[quios|Quíos]], exiliado (junto con su hermano
 [[dionisodoro|Dionisodoro]]) en la colonia panhelénica de Turios, fundada hacia 444/3 a.C.
 por iniciativa de Pericles. Según el relato del propio diálogo (271c-272b), ambos hermanos
 se dedicaron primero a enseñar la lucha armada (hoplomaquia) y solo en época reciente
@@ -45,4 +45,4 @@ forma de relativismo extremo emparentada con el de Protágoras.
 
 ## Relacionados
 - [[dionisodoro]], [[clinias]], [[ctesipo]], [[socrates]], [[eutidemo-(dialogo)]], [[cratilo-(dialogo)]],
-  [[eristike]], [[protreptikos]]
+  [[eristike]], [[protreptikos]], [[quios]]

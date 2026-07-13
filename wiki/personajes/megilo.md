@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, lacedemonio]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Esparta"
@@ -12,7 +12,7 @@ wikipedia:
 # Megilo
 
 ## Biografía
-Lacedemonio (espartano); su familia es *próxenos* (representante oficial) de los
+[[esparta|Lacedemonio]] (espartano); su familia es *próxenos* (representante oficial) de los
 intereses atenienses en Esparta desde antes de las Guerras Médicas, lo que explica su
 simpatía hacia Atenas pese a su origen. Sin registro histórico independiente; figura
 dramática de [[leyes-(dialogo)|Leyes]]. Fuente: el propio diálogo.
@@ -30,4 +30,4 @@ Clinias a reconocer honestamente los límites de su propio sistema cuando el Ext
 los señala.
 
 ## Relacionados
-- [[clinias-de-creta]], [[leyes-(dialogo)]]
+- [[clinias-de-creta]], [[leyes-(dialogo)]], [[esparta]]

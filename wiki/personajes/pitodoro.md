@@ -2,7 +2,7 @@
 type: personaje
 tags: [testigo]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Pitodoro
 
 ## Biografía
-Ateniense, hijo de Isóloco; discípulo de pago de [[zenon-de-elea|Zenón]]. Fuente: el propio
+[[atenas|Ateniense]], hijo de Isóloco; discípulo de pago de [[zenon-de-elea|Zenón]]. Fuente: el propio
 diálogo.
 
 ## Apariciones
@@ -27,4 +27,4 @@ No interviene en el contenido filosófico; es el testigo original de la cadena d
 transmisión narrativa (Pitodoro → Antifonte → Céfalo → el lector).
 
 ## Relacionados
-- [[zenon-de-elea]], [[antifonte]], [[parmenides-(dialogo)]]
+- [[zenon-de-elea]], [[antifonte]], [[parmenides-(dialogo)]], [[atenas]]

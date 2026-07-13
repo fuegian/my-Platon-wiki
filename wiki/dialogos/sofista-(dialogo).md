@@ -2,7 +2,7 @@
 type: dialogo
 tags: [ontologia, no-ser, dialectica, lenguaje]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos V - Madrid, Gredos - 1988.pdf]]"
 stephanus: "216a–268d"
 fecha_dramatica: "399 a.C. (continuación directa del Teeteto, un día después)"
@@ -96,3 +96,5 @@ Continuación directa del Teeteto, un día después, en el mismo lugar (Atenas).
 - [[protagoras-(dialogo)|Protágoras]] (aludido como posible autor de las "Antilogías",
   232d-233a)
 - [[extranjero-de-elea]], [[megista-gene]], [[dialectica]], [[eikon-eidolon-phantasma]]
+- [[chorismos]], [[eidos]], [[peras-apeiron]]
+- [[cirene]], [[elea]]

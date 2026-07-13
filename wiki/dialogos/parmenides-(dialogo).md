@@ -2,7 +2,7 @@
 type: dialogo
 tags: [formas, dialectica, metodo, metafisica]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos V - Madrid, Gredos - 1988.pdf]]"
 stephanus: "126a–166c"
 fecha_dramatica: "c. 450 a.C. (Sócrates ~20 años; probablemente ficción literaria, según nota de la edición Gredos)"
@@ -114,3 +114,6 @@ Pitodoro en el Cerámico.
   (según nota de la edición, la extensión de las Formas a cosas viles, negada aquí en
   130c-e, sí se admite en Filebo 15a, Timeo 30a/31b y Carta VII 342d)
 - [[parmenides]], [[zenon-de-elea]], [[antifonte]], [[eidos]], [[dialectica]]
+- [[el-parricidio-de-parmenides]], [[falacia-de-lo-bello-y-la-participacion]]
+- [[chorismos]], [[khora]], [[megista-gene]], [[peras-apeiron]]
+- [[clazomenas]], [[elea]]

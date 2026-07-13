@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, politico]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 450 a.C."
 muerte: "404 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Alcib%C3%ADades"
 # Alcibíades
 
 ## Biografía
-Político y general ateniense (c. 450-404 a.C.), pupilo de Pericles y, durante un período,
+Político y general [[atenas|ateniense]] (c. 450-404 a.C.), pupilo de Pericles y, durante un período,
 el más cercano de los jóvenes discípulos de Sócrates. Célebre por su ambición, su
 brillantez y su carrera política errática — pasó de liderar la expedición a Sicilia a
 desertar a Esparta y luego a Persia antes de regresar a Atenas. Su conducta política
@@ -68,4 +68,5 @@ filosófica y la vida política que finalmente elige.
 ## Relacionados
 - [[socrates]], [[protagoras]], [[calias]], [[critias]], [[diotima]], [[eros]],
   [[la-escalera-del-amor]], [[banquete-(dialogo)]], [[laques]], [[la-guerra-del-peloponeso]],
-  [[alcibiades-i-(dialogo-apocrifo)]], [[alcibiades-ii-(dialogo-dudoso)]], [[daimon]]
+  [[alcibiades-i-(dialogo-apocrifo)]], [[alcibiades-ii-(dialogo-dudoso)]], [[daimon]],
+  [[atenas]]

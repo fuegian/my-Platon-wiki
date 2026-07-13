@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, pitagorico, tebano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Tebas"
@@ -12,7 +12,7 @@ wikipedia:
 # Simmias
 
 ## Biografía
-Tebano, discípulo del pitagórico Filolao. Junto con su compatriota [[cebes|Cebes]], viajó a
+[[tebas|Tebano]], discípulo del pitagórico Filolao. Junto con su compatriota [[cebes|Cebes]], viajó a
 Atenas para pasar los últimos días de Sócrates junto a él. Fuente: el propio diálogo.
 
 ## Apariciones
@@ -32,4 +32,4 @@ propia escuela (la armonía del alma) a examen crítico. Su objeción es la más
 elaborada del diálogo y obliga a Sócrates a un argumento en varios pasos para refutarla.
 
 ## Relacionados
-- [[cebes]], [[socrates]], [[fedon-(dialogo)]], [[argumento-de-la-afinidad]]
+- [[cebes]], [[socrates]], [[fedon-(dialogo)]], [[argumento-de-la-afinidad]], [[tebas]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, politico, acusador-de-socrates]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/%C3%81nito"
 # Ánito
 
 ## Biografía
-Ateniense, hijo de Antemión; enriquecido por su propio trabajo (curtiduría), de carácter
+[[atenas|Ateniense]], hijo de Antemión; enriquecido por su propio trabajo (curtiduría), de carácter
 moderado según la caracterización que hace Sócrates de él en el propio diálogo, y padre que
 educó bien a su hijo. Nota histórica externa al diálogo, necesaria para entender la escena:
 Ánito fue, junto con Meleto (ya con página en esta wiki) y Licón, uno de los acusadores de
@@ -39,4 +39,4 @@ retrospectiva que invita el diálogo, lo llevaría a convertirse en acusador de 
 
 ## Relacionados
 - [[menon-(dialogo)]], [[meleto]], [[apologia-de-socrates-(dialogo)]], [[temistocles]], [[aristides]],
-  [[pericles]], [[socrates]]
+  [[pericles]], [[socrates]], [[atenas]]

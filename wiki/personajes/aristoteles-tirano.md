@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, treinta-tiranos]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Aristóteles (el Treinta Tirano)
 
 ## Biografía
-Ateniense, probablemente el hijo de Timócrates mencionado por Tucídides como general
+[[atenas|Ateniense]], probablemente el hijo de Timócrates mencionado por Tucídides como general
 ateniense en 426 a.C.; posteriormente, según Jenofonte (*Helénicas*), miembro de los
 Treinta Tiranos. **No debe confundirse en absoluto** con el filósofo Aristóteles,
 discípulo de Platón en la Academia — de ahí el sufijo distintivo en el nombre de esta
@@ -33,4 +33,4 @@ No sostiene tesis propia; su función dramática es la de respondiente pasivo qu
 Parménides desarrollar el ejercicio hipotético sin interrupciones sustantivas.
 
 ## Relacionados
-- [[parmenides]], [[parmenides-(dialogo)]]
+- [[parmenides]], [[parmenides-(dialogo)]], [[atenas]]

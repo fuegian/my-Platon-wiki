@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, politico, atenas]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 495 a.C."
 muerte: "429 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Pericles"
 # Pericles
 
 ## Biografía
-Estadista y general ateniense (c. 495-429 a.C.), figura dominante de la política de Atenas
+Estadista y general [[atenas|ateniense]] (c. 495-429 a.C.), figura dominante de la política de Atenas
 durante buena parte del siglo V a.C. y responsable, entre otras cosas, del programa de
 construcciones que incluyó el Partenón, del fortalecimiento de la Liga de Delos como
 instrumento de poder ateniense, y de la conducción de Atenas en los primeros años de la

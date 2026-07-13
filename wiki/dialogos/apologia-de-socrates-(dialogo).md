@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, juicio, temprano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "17a–42a"
 fecha_dramatica: "399 a.C. (día del juicio)"
@@ -59,3 +59,8 @@ condenado— sobre la muerte y el sentido de su misión filosófica.
 - [[meleto]], [[querefonte]], [[socrates]], [[delfos]], [[sophia]]
 - [[la-guerra-del-peloponeso]], [[los-treinta-tiranos]] (contexto biográfico de Sócrates
   citado en su defensa)
+- [[dilema-de-eutifron]], [[el-orador-como-ordenador-del-alma]], [[prosopopeya-de-las-leyes]]
+  (argumentos de otros diálogos que citan este)
+- [[daimon]], [[mayeutica]], [[sofistica]]
+- [[atenas]], [[delos]]
+- [[mito-escatologico-del-gorgias]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, hermano-de-platon]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -31,4 +31,5 @@ llevando a Sócrates a construir toda la ciudad ideal y a exponer la metafísica
 Formas para responderle satisfactoriamente.
 
 ## Relacionados
-- [[adimanto]], [[trasimaco]], [[socrates]], [[republica-(dialogo)]], [[el-anillo-de-giges]]
+- [[adimanto]], [[trasimaco]], [[socrates]], [[republica-(dialogo)]], [[el-anillo-de-giges]],
+  [[atenas]]

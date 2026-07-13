@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico-o-mitico]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Farsalia (Tesalia)"
@@ -14,7 +14,7 @@ wikipedia: "https://es.wikipedia.org/wiki/S%C3%ADsifo"
 ## Biografía
 Nombre compartido por el rey mítico castigado eternamente en el Hades (a empujar una roca
 cuesta arriba que siempre vuelve a caer, cf. Odisea XI 593-600) y, en el diálogo apócrifo
-homónimo, un personaje presentado como hombre influyente de Farsalia contemporáneo de
+homónimo, un personaje presentado como hombre influyente de [[farsalia|Farsalia]] contemporáneo de
 Filipo de Macedonia (según Teopompo). Fuente: Wikipedia y el propio diálogo.
 
 ## Apariciones
@@ -31,4 +31,4 @@ hacia el escepticismo sobre el valor de la deliberación colectiva frente al fut
 incierto.
 
 ## Relacionados
-- [[sisifo-(dialogo-apocrifo)]], [[axioco-(dialogo-apocrifo)]], [[socrates]]
+- [[sisifo-(dialogo-apocrifo)]], [[axioco-(dialogo-apocrifo)]], [[socrates]], [[farsalia]]

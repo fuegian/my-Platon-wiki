@@ -2,7 +2,7 @@
 type: dialogo
 tags: [inmortalidad-del-alma, formas, muerte, mito]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos III - Madrid, Gredos - 2008.pdf]]"
 stephanus: "57a–118a"
 fecha_dramatica: "399 a.C. (día de la ejecución de Sócrates)"
@@ -117,3 +117,8 @@ ahí el mes de espera entre juicio y muerte (58a-c).
   anotadas en las páginas de conceptos y argumentos)
 - [[socrates]], [[fedon]], [[equecrates]], [[simmias]], [[cebes]], [[eidos]], [[anamnesis]],
   [[aitia]], [[soma-sema]]
+- [[argumento-contra-el-flujo-universal]], [[argumento-de-la-inmortalidad-por-automovimiento]],
+  [[el-argumento-del-principio-de-no-contradiccion]], [[eros-como-deseo-de-inmortalidad]]
+- [[agathon]], [[chorismos]], [[eros]], [[khora]]
+- [[cirene]], [[elide]], [[fliunte]], [[megara]], [[tebas]]
+- [[mito-del-carro-alado]], [[mito-escatologico-del-gorgias]]

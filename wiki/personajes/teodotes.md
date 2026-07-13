@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, siracusano]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Siracusa"
@@ -12,7 +12,7 @@ wikipedia:
 # Teodotes
 
 ## Biografía
-Noble siracusano, tío de [[heraclides|Heraclides]]; involucrado en las negociaciones y
+Noble [[siracusa|siracusano]], tío de [[heraclides|Heraclides]]; involucrado en las negociaciones y
 conflictos en torno a [[dionisio-ii|Dionisio II]] y [[dion|Dión]] durante el tercer viaje
 de Platón a Sicilia. Fuente: las Cartas de Platón.
 
@@ -26,4 +26,4 @@ de Platón a Sicilia. Fuente: las Cartas de Platón.
 No sostiene tesis propia; figura política secundaria del entorno de Dión.
 
 ## Relacionados
-- [[heraclides]], [[dion]], [[dionisio-ii]], [[carta-iii-(carta)]], [[carta-iv-(carta)]]
+- [[heraclides]], [[dion]], [[dionisio-ii]], [[carta-iii-(carta)]], [[carta-iv-(carta)]], [[siracusa]]

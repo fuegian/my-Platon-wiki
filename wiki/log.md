@@ -470,3 +470,70 @@ banquete-y-fedro) para ver si hay pistas no usadas dentro de lo ya ingerido.
 Con Leyes completo, quedan ingeridos los 9 volúmenes de Diálogos de la edición Gredos
 (Diálogos I-IX). Pendiente evaluar si hay más fuentes primarias por ingerir (Epigramas u
 otras obras menores no cubiertas por esta colección) o pasar a fuentes secundarias.
+
+## [2026-07-12] lint | lugares de nacimiento de personajes
+A pedido del usuario: revisión del campo `lugar_nacimiento` de las 107 páginas de
+`wiki/personajes/`, enlace de cada personaje con su lugar de nacimiento, y creación de
+página propia para todo lugar de nacimiento que no la tuviera. Trabajo dividido en cuatro
+agentes en paralelo (creación de lugares nuevos + tres lotes de edición de personajes).
+
+Creadas 26 páginas nuevas en `wiki/lugares/`: tebas, mileto, quios, tarento, escepsis,
+siracusa, eubea, fliunte, megara, creta, elide, elea, clazomenas, mantinea, locros,
+leontinos, atarnea, efeso, larisa, acragante, abdera, macedonia, ceos, farsalia, cirene,
+calcedonia — todas con link y descripción verificados contra Wikipedia. Casos donde el
+slug real de Wikipedia en español difiere del nombre griego/clásico usado como filename
+(anotado explícitamente en cada página, no solo en el frontmatter): elea → artículo real es
+"Velia"; atarnea → "Atarneo"; farsalia → "Farsala" (Farsalia en Wikipedia es el poema de
+Lucano); calcedonia → "Calcedón" (Calcedonia es el mineral); acragante → "Agrigento" (sin
+artículo propio para el nombre griego antiguo).
+
+Enlazados con `[[wikilink]]` (en Biografía, donde el texto ya mencionaba el gentilicio/
+origen, y en Relacionados) los personajes cuyo `lugar_nacimiento` corresponde a un lugar
+existente o nuevo: 57 con Atenas (incluidos los nacidos en demos áticos — Falero,
+Cidatenón, Anagirunte, Estiria, Alopece, Peania, Mirrinunte, Sunio, Píteo, Acarnas,
+Aixone — que no reciben página propia por ser subdivisiones de la propia Atenas), 1 con
+Esparta (Megilo), y el resto repartidos entre las 26 páginas nuevas.
+
+Completado `lugar_nacimiento: "Atenas"` en `eudico.md` (estaba vacío en el frontmatter pese
+a que el cuerpo ya afirmaba "Ateniense, hijo de Apemanto..." — dato tomado de la propia
+página, no inventado). Dejados sin enlazar, por no tener lugar de nacimiento conocido ni
+en frontmatter ni en el cuerpo: arquelao, eudico (el resto de datos, no el lugar ya
+resuelto), erasistrato, eutifron, filebo.
+
+`updated: 2026-07-12` en las ~102 páginas de personaje tocadas y en las 26 páginas de
+lugar nuevas.
+
+## [2026-07-12] consulta | por qué Sócrates no aparecía enlazado a episteme
+El usuario notó que `socrates.md` no enlazaba `episteme.md` pese a que Sócrates desarrolla
+la distinción episteme/orthé doxa en Menón, República y Teeteto. Corregido: agregado un
+párrafo en "Posición filosófica atribuida" de `socrates.md` sobre esa distinción, y
+enlace cruzado en ambas direcciones (`socrates.md` ↔ `episteme.md`).
+
+## [2026-07-12] lint | referencias cruzadas faltantes entre diálogos/cartas y conceptos-argumentos-lugares-mitos-instituciones
+A partir del hallazgo anterior, corrida de un script (Node, ad hoc) sobre las 356 páginas
+de la wiki para detectar el mismo patrón de forma sistemática: páginas de
+`conceptos/argumentos/lugares/mitos/instituciones` que enlazan a un diálogo o carta como
+fuente, sin que ese diálogo/carta enlace de vuelta en ningún lugar de su propio archivo.
+Encontrados 205 enlaces faltantes en 39 páginas de `wiki/dialogos/`, `wiki/dialogos-dudosos/`
+y `wiki/cartas/`. Corregidos todos agregando los wikilinks faltantes a la sección
+Relacionados de cada página afectada (sin reescribir prosa existente) y actualizando su
+`updated:` a 2026-07-12.
+
+Tocadas: republica-(dialogo), protagoras-(dialogo), gorgias-(dialogo), eutidemo-(dialogo),
+banquete-(dialogo), parmenides-(dialogo), apologia-de-socrates-(dialogo), politico-(dialogo),
+sofista-(dialogo), fedro-(dialogo), cratilo-(dialogo), leyes-(dialogo),
+teages-(dialogo-dudoso), carmides-(dialogo), criton-(dialogo), eutifron-(dialogo),
+fedon-(dialogo), filebo-(dialogo), hipias-mayor-(dialogo), hipias-menor-(dialogo),
+ion-(dialogo), laques-(dialogo), lisis-(dialogo), menexeno-(dialogo), menon-(dialogo),
+minos-(dialogo-dudoso), teeteto-(dialogo), timeo-(dialogo), critias-(dialogo),
+carta-i-(carta), carta-ii-(carta), carta-iii-(carta), carta-iv-(carta), carta-vi-(carta),
+carta-vii-(carta), carta-viii-(carta), carta-ix-(carta), carta-xii-(carta),
+carta-xiii-(carta).
+
+Verificado con el mismo script tras los arreglos: 0 enlaces asimétricos restantes, 0
+páginas huérfanas (salvo `log.md`, que no cuenta como página de contenido).
+
+Pendiente, no cubierto por este lint: chequeo simétrico equivalente para
+`personajes/` y `autores/` como fuente (el script solo evaluó
+conceptos/argumentos/lugares/mitos/instituciones como origen), y una revisión más fina de
+si cada enlace agregado merece prosa explicativa en vez de quedar como link suelto.

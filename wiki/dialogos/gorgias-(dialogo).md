@@ -2,7 +2,7 @@
 type: dialogo
 tags: [retorica, justicia, sofistica, mito]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos II - Madrid, Gredos - 2008.pdf]]"
 stephanus: "447a–527a"
 fecha_dramatica: "indeterminada — hay tensión interna: la referencia a Pericles ya muerto (503c) sugiere poco después de 429 a.C., pero Calicles se presenta como políticamente activo y Arquelao aparece como rey de Macedonia (cargo que ocupó recién desde 413 a.C.); Platón no parece buscar precisión cronológica aquí"
@@ -103,3 +103,6 @@ justo, 526b).
   entre el mito escatológico de 523a y Fedón 107d / República 614b)
 - [[gorgias]], [[polo]], [[calicles]], [[querefonte]], [[arquelao]],
   [[sofistica]], [[atenas]], [[physis]], [[kosmos]], [[sophrosyne]]
+- [[critica-a-la-retorica-sin-dialectica]] (argumento de otro diálogo que cita este)
+- [[dano-vs-culpa]], [[democracia]], [[pharmakon]], [[psicagogia]], [[soma-sema]]
+- [[acragante]], [[leontinos]]

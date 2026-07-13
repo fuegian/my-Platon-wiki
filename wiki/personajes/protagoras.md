@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, sofista]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 490 a.C."
 muerte: "c. 420 a.C."
 lugar_nacimiento: "Abdera"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Prot%C3%A1goras"
 # Protágoras
 
 ## Biografía
-El más célebre e influyente de los sofistas griegos (c. 490-420 a.C.), nacido en Abdera,
+El más célebre e influyente de los sofistas griegos (c. 490-420 a.C.), nacido en [[abdera|Abdera]],
 en Tracia (la misma ciudad natal de Demócrito). Famoso por su relativismo —resumido en la
 máxima "el hombre es la medida de todas las cosas"— y por cobrar sumas muy elevadas por su
 enseñanza. Hacia 445 a.C. redactó, por encargo de Pericles, el código de leyes para la
@@ -41,4 +41,4 @@ posiciones iniciales de ambos ([[protagoras-(dialogo)]] 361a-c).
 
 ## Relacionados
 - [[socrates]], [[hipias]], [[prodico]], [[arete]], [[mito-de-prometeo-y-epimeteo]],
-  [[sofistica]], [[calias]]
+  [[sofistica]], [[calias]], [[abdera]]

@@ -2,7 +2,7 @@
 type: carta
 tags: [arquitas, filosofia-y-politica]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "357d–358c"
 destinatario: "Arquitas de Tarento"
@@ -34,3 +34,4 @@ consistente del intercambio con Arquitas.
 
 ## Relacionados
 - [[arquitas-de-tarento]], [[carta-vii-(carta)]], [[republica-(dialogo)]]
+- [[tarento]]

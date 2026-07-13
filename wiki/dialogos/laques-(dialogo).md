@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, definicion, aporetico, temprano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "178a–201c"
 fecha_dramatica: "c. 420 a.C. (posterior a la batalla de Delión, 424 a.C.)"
@@ -55,3 +55,5 @@ las dos definiciones propuestas por los generales logra sostener.
 - [[hipias-menor-(dialogo)]], [[protagoras-(dialogo)]] (comparten el problema del valor y la voluntariedad)
 - [[nicias]], [[laques]], [[lisimaco]], [[melesias]], [[andreia]],
   [[la-guerra-del-peloponeso]]
+- [[enthousiasmos]], [[kalon]], [[sophrosyne]]
+- [[esparta]]

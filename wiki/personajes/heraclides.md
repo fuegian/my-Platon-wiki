@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, siracusano]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte: "c. 351 a.C."
 lugar_nacimiento: "Siracusa"
@@ -12,7 +12,7 @@ wikipedia:
 # Heraclides (noble siracusano)
 
 ## Biografía
-Noble siracusano, desterrado por [[dionisio-ii|Dionisio II]]; aliado de
+Noble [[siracusa|siracusano]], desterrado por [[dionisio-ii|Dionisio II]]; aliado de
 [[dion|Dión]] en su campaña militar contra Dionisio. Sobrino de Teodotes. Fuente: las
 Cartas de Platón.
 
@@ -29,4 +29,4 @@ No sostiene tesis propia; figura política del entorno de Dión, cuya ambición 
 observa con cautela.
 
 ## Relacionados
-- [[dion]], [[dionisio-ii]], [[teodotes]], [[carta-iii-(carta)]], [[carta-iv-(carta)]]
+- [[dion]], [[dionisio-ii]], [[teodotes]], [[carta-iii-(carta)]], [[carta-iv-(carta)]], [[siracusa]]

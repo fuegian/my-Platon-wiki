@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, pitagorico]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Locros (Italia)"
@@ -12,7 +12,7 @@ wikipedia:
 # Timeo de Locros
 
 ## Biografía
-Pitagórico de Locros (Magna Grecia), "el que más astronomía conoce" del grupo y "el que
+Pitagórico de [[locros|Locros]] (Magna Grecia), "el que más astronomía conoce" del grupo y "el que
 más se ha ocupado en conocer la naturaleza del universo"; de alto rango político en su
 ciudad. Según nota de la edición Gredos, la fama del buen orden político de Locros era un
 tópico usual y probablemente estaba gobernada, en la fecha dramática, por pitagóricos —
@@ -33,4 +33,4 @@ números, sólidos regulares) presentado bajo el estatus epistemológico del
 [[eikos-logos|"relato verosímil"]].
 
 ## Relacionados
-- [[socrates]], [[critias-el-viejo]], [[hermocrates]], [[timeo-(dialogo)]], [[demiurgo]]
+- [[socrates]], [[critias-el-viejo]], [[hermocrates]], [[timeo-(dialogo)]], [[demiurgo]], [[locros]]

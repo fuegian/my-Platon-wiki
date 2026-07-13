@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, sofista]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Calcedonia"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Tras%C3%ADmaco"
 # Trasímaco
 
 ## Biografía
-Sofista y retórico de Calcedonia, figura histórica documentada independientemente de
+Sofista y retórico de [[calcedonia|Calcedonia]], figura histórica documentada independientemente de
 Platón (se conservan fragmentos y testimonios sobre su técnica retórica). Fuente: el propio
 diálogo y Wikipedia.
 
@@ -40,4 +40,4 @@ intereses de quien manda; la vida más envidiable es la del injusto con poder il
 
 ## Relacionados
 - [[polemarco]], [[glaucon]], [[adimanto]], [[socrates]], [[republica-(dialogo)]],
-  [[calicles]], [[polo]], [[gorgias-(dialogo)]]
+  [[calicles]], [[polo]], [[gorgias-(dialogo)]], [[calcedonia]]

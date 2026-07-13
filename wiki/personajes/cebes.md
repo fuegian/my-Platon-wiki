@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, pitagorico, tebano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Tebas"
@@ -12,7 +12,7 @@ wikipedia:
 # Cebes
 
 ## Biografía
-Tebano, discípulo del pitagórico Filolao, junto con su compatriota [[simmias|Simmias]].
+[[tebas|Tebano]], discípulo del pitagórico Filolao, junto con su compatriota [[simmias|Simmias]].
 Descrito por Sócrates como "el más resistente en dar fe a los argumentos" (92a). Fuente: el
 propio diálogo.
 
@@ -35,4 +35,4 @@ genuinamente imperecedera.
 
 ## Relacionados
 - [[simmias]], [[socrates]], [[fedon-(dialogo)]], [[argumento-de-la-afinidad]],
-  [[argumento-de-la-forma-inmanente]]
+  [[argumento-de-la-forma-inmanente]], [[tebas]]

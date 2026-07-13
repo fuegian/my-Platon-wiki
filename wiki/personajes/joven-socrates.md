@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, homonimo]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -34,4 +34,4 @@ articulaciones naturales de un género antes de dividirlo.
 
 ## Relacionados
 - [[socrates]], [[teeteto]], [[extranjero-de-elea]], [[politico-(dialogo)]],
-  [[sofista-(dialogo)]], [[dialectica]]
+  [[sofista-(dialogo)]], [[dialectica]], [[atenas]]

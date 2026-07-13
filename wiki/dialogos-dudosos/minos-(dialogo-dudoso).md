@@ -2,7 +2,7 @@
 type: dialogo
 tags: [ley, nomos, definicion]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "313a–321d"
 fecha_dramatica: "sin marco narrativo"
@@ -78,3 +78,4 @@ platónicos de Minos.
 - [[hiparco-(dialogo-dudoso)]], [[gorgias-(dialogo)]], [[basilike-techne]],
   [[politico-(dialogo)]], [[leyes-(dialogo)]], [[eutifron-(dialogo)]], [[minos-mitico]],
   [[clinias-de-creta]]
+- [[mito-escatologico-del-gorgias]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, agonizante]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -29,4 +29,4 @@ ante la muerte real — su temor inicial contradice su desdén filosófico previ
 argumento más "platónico" (no los epicúreo-cínicos) logra consolarlo de verdad.
 
 ## Relacionados
-- [[clinias]], [[alcibiades]], [[socrates]], [[axioco-(dialogo-apocrifo)]]
+- [[clinias]], [[alcibiades]], [[socrates]], [[axioco-(dialogo-apocrifo)]], [[atenas]]

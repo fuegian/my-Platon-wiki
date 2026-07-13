@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, eleata]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Elea"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Zen%C3%B3n_de_Elea"
 # Zenón de Elea
 
 ## Biografía
-Filósofo de Elea, discípulo (y según algunas fuentes citadas en nota, *paidiká* o
+Filósofo de [[elea|Elea]], discípulo (y según algunas fuentes citadas en nota, *paidiká* o
 "favorito") de [[parmenides|Parménides]], célebre por sus paradojas contra la pluralidad y
 el movimiento. Diógenes Laercio, siguiendo a Apolodoro, lo llama hijo adoptivo de
 Parménides. Fuente: Wikipedia y notas de la edición Gredos.
@@ -31,4 +31,4 @@ indirectos (reducción al absurdo) contra la pluralidad y el movimiento, en apoy
 tesis de su maestro Parménides.
 
 ## Relacionados
-- [[parmenides]], [[socrates]], [[parmenides-(dialogo)]]
+- [[parmenides]], [[socrates]], [[parmenides-(dialogo)]], [[elea]]

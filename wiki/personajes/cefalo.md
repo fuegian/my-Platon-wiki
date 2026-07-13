@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, anciano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Siracusa (afincado en Atenas)"
@@ -12,7 +12,7 @@ wikipedia:
 # Céfalo
 
 ## Biografía
-Metic (extranjero residente) siracusano afincado en Atenas por invitación de Pericles;
+Metic (extranjero residente) [[siracusa|siracusano]] afincado en Atenas por invitación de Pericles;
 próspero fabricante de escudos. Padre de [[polemarco|Polemarco]], [[lisias|Lisias]] y
 Eutidemo. Fuente: el propio diálogo y datos históricos generales sobre la familia (conocida
 también por los discursos de Lisias).
@@ -35,4 +35,4 @@ motivada por el temor a la muerte y el deseo de tranquilidad de conciencia, más
 argumento filosófico articulado.
 
 ## Relacionados
-- [[polemarco]], [[lisias]], [[socrates]], [[republica-(dialogo)]]
+- [[polemarco]], [[lisias]], [[socrates]], [[republica-(dialogo)]], [[siracusa]]

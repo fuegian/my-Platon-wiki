@@ -2,7 +2,7 @@
 type: carta
 tags: [siracusa, constitucion, regimenes]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "352a–357d"
 destinatario: "los parientes y amigos de Dión"
@@ -43,3 +43,5 @@ testimonio de primera mano del compromiso político platónico en Sicilia.
 - [[carta-vii-(carta)]], [[dion]], [[dionisio-i]], [[dionisio-ii]],
   [[clasificacion-de-regimenes-en-el-politico]],
   [[el-ciclo-de-decadencia-constitucional]], [[leyes-(dialogo)]]
+- [[el-argumento-del-tirano-joven]]
+- [[siracusa]]

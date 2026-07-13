@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, orador, logografo]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 445 a.C."
 muerte: "c. 380 a.C."
 lugar_nacimiento: "Atenas (de origen siracusano)"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Lisias"
 # Lisias
 
 ## Biografía
-Orador y logógrafo ateniense (c. 445-380 a.C.), hijo de [[cefalo|Céfalo]] (comerciante
+Orador y logógrafo [[atenas|ateniense]] (c. 445-380 a.C.), hijo de [[cefalo|Céfalo]] (comerciante
 siracusano afincado en Atenas) y hermano de [[polemarco|Polemarco]] y de Eutidemo. Perdió
 gran parte de su fortuna bajo el gobierno de los Treinta Tiranos, que ejecutó a Polemarco;
 huyó y participó en la restauración democrática. Célebre por su estilo llano y persuasivo
@@ -38,4 +38,4 @@ somete a crítica (ver [[critica-a-la-retorica-sin-dialectica]]).
 
 ## Relacionados
 - [[fedro]], [[fedro-(dialogo)]], [[critica-a-la-retorica-sin-dialectica]], [[cefalo]],
-  [[polemarco]], [[republica-(dialogo)]]
+  [[polemarco]], [[republica-(dialogo)]], [[atenas]]

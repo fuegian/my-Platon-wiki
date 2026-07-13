@@ -2,17 +2,17 @@
 type: personaje
 tags: [interlocutor, secundario]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
-lugar_nacimiento:
+lugar_nacimiento: "Atenas"
 wikipedia:
 ---
 
 # Éudico
 
 ## Biografía
-Ateniense, hijo de Apemanto, discípulo de [[hipias|Hipias]] ([[hipias-menor-(dialogo)|Hipias
+[[atenas|Ateniense]], hijo de Apemanto, discípulo de [[hipias|Hipias]] ([[hipias-menor-(dialogo)|Hipias
 Menor]] 363a, nota del traductor a 375a). Sin registro histórico independiente. Fuente: el
 propio diálogo.
 
@@ -26,4 +26,4 @@ No participa en el contenido filosófico del diálogo; funciona como moderador q
 intercambio entre Sócrates e Hipias.
 
 ## Relacionados
-- [[socrates]], [[hipias]]
+- [[socrates]], [[hipias]], [[atenas]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, cretense, legislador]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Cnosos (Creta)"
@@ -12,7 +12,7 @@ wikipedia:
 # Clinias (de Creta)
 
 ## Biografía
-Cretense de Cnosos, uno de los diez encargados por su ciudad de fundar una nueva colonia
+Cretense de [[creta|Cnosos]], uno de los diez encargados por su ciudad de fundar una nueva colonia
 (más tarde llamada Magnesia). Sin registro histórico independiente; figura dramática de
 [[leyes-(dialogo)|Leyes]]. **Persona distinta** del [[clinias|Clinias]] joven ateniense de
 [[eutidemo-(dialogo)|Eutidemo]] y [[axioco-(dialogo-apocrifo)|Axíoco]], ya con página
@@ -33,4 +33,4 @@ hacia la virtud completa. Su necesidad práctica e inminente de legislar una ciu
 al diálogo entero su marco motivador.
 
 ## Relacionados
-- [[megilo]], [[leyes-(dialogo)]], [[clinias]]
+- [[megilo]], [[leyes-(dialogo)]], [[clinias]], [[creta]]

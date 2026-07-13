@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, joven, eupatrida]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Clinias
 
 ## Biografía
-Joven ateniense de familia eupátrida, hijo de [[axioco|Axíoco]] y nieto de
+Joven [[atenas|ateniense]] de familia eupátrida, hijo de [[axioco|Axíoco]] y nieto de
 Alcibíades el viejo; primo, por tanto, del [[alcibiades|Alcibíades]] "vivo" en la acción
 dramática del diálogo (275b). Sin registro histórico independiente más allá de las
 apariciones platónicas. Fuente: el propio diálogo.
@@ -45,4 +45,4 @@ dramática del diálogo— una capacidad filosófica genuina, distinta de la de 
 ## Relacionados
 - [[eutidemo]], [[dionisodoro]], [[ctesipo]], [[alcibiades]], [[socrates]],
   [[eutidemo-(dialogo)]], [[argumento-de-los-bienes-y-la-felicidad]],
-  [[axioco]], [[axioco-(dialogo-apocrifo)]], [[clinias-de-creta]]
+  [[axioco]], [[axioco-(dialogo-apocrifo)]], [[clinias-de-creta]], [[atenas]]

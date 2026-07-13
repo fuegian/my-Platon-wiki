@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -31,4 +31,4 @@ termina cediendo casi todos los puntos a Sócrates sin abandonar del todo su pos
 inicial.
 
 ## Relacionados
-- [[filebo]], [[socrates]], [[calias]], [[filebo-(dialogo)]]
+- [[filebo]], [[socrates]], [[calias]], [[filebo-(dialogo)]], [[atenas]]

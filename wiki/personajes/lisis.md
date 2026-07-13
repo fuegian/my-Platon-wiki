@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, joven]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas (demo de Aixone)"
@@ -13,7 +13,7 @@ wikipedia:
 
 ## Biografía
 Adolescente ateniense (12-14 años en la fecha dramática del diálogo), hijo mayor de
-Demócrates, del demo de Aixone; se lo describe como de gran belleza y muy admirado por sus
+Demócrates, del demo de [[atenas|Aixone]]; se lo describe como de gran belleza y muy admirado por sus
 compañeros ([[lisis-(dialogo)|Lisis]] 207a). Sin registro histórico fuera del diálogo platónico que
 lleva su nombre. Es objeto del enamoramiento de [[hipotales|Hipotales]], aunque el propio
 Lisis, tímido, no participa activamente hasta bien avanzada la conversación.
@@ -29,4 +29,4 @@ sigue las preguntas de Sócrates sobre [[philia|la amistad]] y admite, al final,
 compartida de que no han logrado descubrir qué es un amigo (223b).
 
 ## Relacionados
-- [[socrates]], [[menexeno-(dialogo)]], [[hipotales]], [[philia]]
+- [[socrates]], [[menexeno-(dialogo)]], [[hipotales]], [[philia]], [[atenas]]

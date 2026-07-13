@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, convencionalismo]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Hermógenes
 
 ## Biografía
-Ateniense, hijo de Hipónico y hermano de [[calias|Calias]] (el rico patrocinador de
+[[atenas|Ateniense]], hijo de Hipónico y hermano de [[calias|Calias]] (el rico patrocinador de
 sofistas de [[protagoras-(dialogo)|Protágoras]]). Según Jenofonte (*Memorabilia* I 2, 48;
 II 10, 3; *Banquete* VIII 3), fue uno de los íntimos de Sócrates: lo instiga a que prepare
 su discurso de defensa y asiste a sus últimos momentos. No se le conoce con certeza
@@ -42,4 +42,4 @@ seres deben tener una esencia estable e independiente de la opinión de cada cua
 
 ## Relacionados
 - [[socrates]], [[cratilo]], [[calias]], [[cratilo-(dialogo)]], [[orthotes-onomaton]],
-  [[physis]]
+  [[physis]], [[atenas]]

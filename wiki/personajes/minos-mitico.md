@@ -2,7 +2,7 @@
 type: personaje
 tags: [mitologico, legislador, cretense]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Creta"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Minos"
 # Minos
 
 ## Biografía
-Rey legendario de Creta, hijo de Zeus y Europa; legislador cuyas leyes se atribuían a
+Rey legendario de [[creta|Creta]], hijo de Zeus y Europa; legislador cuyas leyes se atribuían a
 inspiración directa de Zeus. En la tradición trágica ateniense (ciclo de Teseo) se lo
 retrata como cruel, exigiendo el tributo de jóvenes para el Minotauro; Homero y Hesíodo,
 en cambio, lo presentan como confidente de Zeus (*oaristḗs*) y juez ecuánime de los
@@ -35,4 +35,4 @@ mismo rol de juez justo de los muertos.
 
 ## Relacionados
 - [[minos-(dialogo-dudoso)]], [[gorgias-(dialogo)]], [[radamanto]],
-  [[mito-escatologico-del-gorgias]]
+  [[mito-escatologico-del-gorgias]], [[creta]]

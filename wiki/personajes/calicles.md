@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, politico, hedonismo, physis-nomos]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas (demo de Acarnas)"
@@ -12,7 +12,7 @@ wikipedia:
 # Calicles
 
 ## Biografía
-Político ateniense en ciernes, anfitrión de la reunión en cuya casa transcurre el
+Político [[atenas|ateniense]] en ciernes, anfitrión de la reunión en cuya casa transcurre el
 [[gorgias-(dialogo)|Gorgias]]. No es mencionado en ninguna otra fuente antigua conservada fuera de
 este diálogo, lo cual ha generado debate: algunos estudiosos lo consideran una figura
 ficticia construida por Platón para representar una posición filosófica extrema; otros (en
@@ -51,4 +51,4 @@ los toneles, que placer y bien no son idénticos.
 ## Relacionados
 - [[gorgias-(dialogo)]], [[polo]], [[gorgias]], [[socrates]], [[physis]],
   [[el-derecho-del-mas-fuerte]], [[contra-el-hedonismo-de-calicles]],
-  [[el-orador-como-ordenador-del-alma]]
+  [[el-orador-como-ordenador-del-alma]], [[atenas]]

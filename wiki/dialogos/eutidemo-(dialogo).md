@@ -2,7 +2,7 @@
 type: dialogo
 tags: [eristica, sofistica, protreptico, virtud]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos II - Madrid, Gredos - 2008.pdf]]"
 stephanus: "271a–307c"
 fecha_dramatica: "indeterminada — probablemente década de 420-410 a.C.; sin anclaje cronológico preciso en el texto"
@@ -110,3 +110,6 @@ clasificación de los "intermedios").
   [[fedro-(dialogo)|Fedro]] (paralelos señalados por el traductor; diálogos aún no ingeridos)
 - [[eutidemo]], [[dionisodoro]], [[clinias]], [[ctesipo]], [[criton]],
   [[liceo]], [[eristike]], [[protreptikos]], [[sofistica]], [[sophia]]
+- [[el-argumento-del-discurso-falso]] (argumento de otro diálogo que cita este)
+- [[basilike-techne]]
+- [[atenas]], [[quios]]

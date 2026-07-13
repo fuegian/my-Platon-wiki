@@ -2,7 +2,7 @@
 type: concepto
 tags: [epistemologia, virtud]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 ---
 
 # Episteme
@@ -79,7 +79,7 @@ las estatuas de Dédalo que "se escapan" sin razonamiento que las ate. Es la coi
 más central y literal de todo el cotejo con ese léxico apócrifo.
 
 ## Relacionados
-- [[menon-(dialogo)]], [[anamnesis]], [[la-virtud-como-conocimiento]],
+- [[socrates]], [[menon-(dialogo)]], [[anamnesis]], [[la-virtud-como-conocimiento]],
   [[conocimiento-vs-opinion-verdadera]], [[eutifron]], [[ion-(dialogo)]], [[hipias-mayor-(dialogo)]],
   [[republica-(dialogo)]], [[el-simil-de-la-linea-dividida]],
   [[argumento-del-conocimiento-opinion-e-ignorancia]], [[teeteto-(dialogo)]],

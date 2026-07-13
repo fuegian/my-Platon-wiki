@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, tirano, siracusano]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte: "c. 337 a.C."
 lugar_nacimiento: "Siracusa"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Dionisio_II_de_Siracusa"
 # Dionisio II de Siracusa
 
 ## Biografía
-Hijo de [[dionisio-i|Dionisio I]], sucesor como tirano de Siracusa en 367 a.C. Destinatario
+Hijo de [[dionisio-i|Dionisio I]], sucesor como tirano de [[siracusa|Siracusa]] en 367 a.C. Destinatario
 o motivo de la mayoría de las Cartas de Platón sobre Sicilia. Su relación con Platón —a
 quien [[dion|Dión]] convenció de acudir a instruirlo en filosofía— pasó por dos intentos
 fracasados (segundo y tercer viaje de Platón), con destierro de Dión, confiscación de sus
@@ -40,4 +40,4 @@ profunda.
 
 ## Relacionados
 - [[dionisio-i]], [[dion]], [[carta-vii-(carta)]], [[carta-ii-(carta)]],
-  [[carta-iii-(carta)]], [[carta-xiii-(carta)]]
+  [[carta-iii-(carta)]], [[carta-xiii-(carta)]], [[siracusa]]

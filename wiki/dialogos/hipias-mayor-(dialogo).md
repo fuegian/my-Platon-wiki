@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, sofistica, estetica, aporetico, temprano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "281a–304e"
 fecha_dramatica: "incierta"
@@ -51,3 +51,6 @@ la Antigüedad.
 - [[hipias-menor-(dialogo)]] (mismo interlocutor, Hipias)
 - [[carmides-(dialogo)]], [[lisis-(dialogo)]], [[laques-(dialogo)]] (mismo patrón aporético de definición fallida)
 - [[hipias]], [[kalon]]
+- [[episteme]], [[sophia]]
+- [[sofistica]]
+- [[elide]], [[esparta]]

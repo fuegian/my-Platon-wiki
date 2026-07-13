@@ -2,7 +2,7 @@
 type: personaje
 tags: [autor, historico, discipulo-de-socrates]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento: "c. 427 a.C."
 muerte: "347 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Plat%C3%B3n"
 # Platón
 
 ## Biografía
-Filósofo ateniense (c. 427-347 a.C.), discípulo de Sócrates, fundador de la Academia. Autor
+Filósofo [[atenas|ateniense]] (c. 427-347 a.C.), discípulo de Sócrates, fundador de la Academia. Autor
 de todo el corpus que esta wiki documenta. Pariente por vía materna de
 [[critias|Critias]] y [[carmides|Cármides]] (primo de la madre de Platón y tío materno,
 respectivamente, según precisa [[carta-vii-(carta)|Carta VII]] 324b-325e). Fuente:
@@ -44,4 +44,4 @@ donde aparece.
 
 ## Relacionados
 - [[socrates]], [[critias]], [[carmides]], [[apologia-de-socrates-(dialogo)]],
-  [[fedon-(dialogo)]], [[carta-vii-(carta)]], [[los-treinta-tiranos]]
+  [[fedon-(dialogo)]], [[carta-vii-(carta)]], [[los-treinta-tiranos]], [[atenas]]

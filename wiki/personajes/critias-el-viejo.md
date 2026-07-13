@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, narrador, identidad-disputada]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -42,4 +42,4 @@ familia).
 
 ## Relacionados
 - [[critias]], [[timeo-de-locros]], [[hermocrates]], [[timeo-(dialogo)]],
-  [[critias-(dialogo)]], [[atlantida]], [[quien-es-critias-en-timeo-critias]]
+  [[critias-(dialogo)]], [[atlantida]], [[quien-es-critias-en-timeo-critias]], [[atenas]]

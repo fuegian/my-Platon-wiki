@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, pariente-de-platon]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 446 a.C."
 muerte: "403 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/C%C3%A1rmides_(t%C3%ADo_de_Plat%C3%B3n
 # Cármides
 
 ## Biografía
-Ateniense, hijo de Glaucón y hermano de Perictíone (madre de Platón) — es decir, tío
+[[atenas|Ateniense]], hijo de Glaucón y hermano de Perictíone (madre de Platón) — es decir, tío
 materno de Platón. Miembro del entorno aristocrático cercano a Critias, su primo. Participó
 en 404-403 a.C. en el gobierno de los Treinta Tiranos y murió en 403 a.C. luchando junto a
 [[critias|Critias]] contra los demócratas de Trasíbulo en el Pireo. Fuente: Wikipedia y
@@ -45,4 +45,5 @@ La aporía final de este diálogo (¿es posible un "saber de uno mismo"?) recibe
 alma, no como autoconocimiento reflexivo).
 
 ## Relacionados
-- [[critias]], [[socrates]], [[sophrosyne]], [[los-treinta-tiranos]], [[republica-(dialogo)]]
+- [[critias]], [[socrates]], [[sophrosyne]], [[los-treinta-tiranos]], [[republica-(dialogo)]],
+  [[atenas]]

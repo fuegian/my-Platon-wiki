@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, politico, atenas]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 530 a.C."
 muerte: "c. 468 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Ar%C3%ADstides"
 # Arístides
 
 ## Biografía
-Estadista y general ateniense (c. 530-468 a.C.), apodado "el Justo" por su reputación de
+Estadista y general [[atenas|ateniense]] (c. 530-468 a.C.), apodado "el Justo" por su reputación de
 integridad; participó en Maratón y Salamina y fue el primer administrador del tesoro de la
 Liga de Delos, cargo que organizó con probada honestidad. Padre de [[lisimaco|Lisímaco]],
 interlocutor del diálogo [[laques-(dialogo)|Laques]]. Fuente: Wikipedia.
@@ -35,4 +35,5 @@ propio hijo, y en Gorgias como el raro contraejemplo positivo entre los grandes 
 atenienses.
 
 ## Relacionados
-- [[menon-(dialogo)]], [[lisimaco]], [[laques-(dialogo)]], [[gorgias-(dialogo)]], [[temistocles]], [[anito]]
+- [[menon-(dialogo)]], [[lisimaco]], [[laques-(dialogo)]], [[gorgias-(dialogo)]], [[temistocles]], [[anito]],
+  [[atenas]]

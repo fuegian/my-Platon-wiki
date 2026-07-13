@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, eleata]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Elea"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Parm%C3%A9nides"
 # Parménides
 
 ## Biografía
-Filósofo de Elea (Magna Grecia), fundador de la escuela eleática, autor de un poema
+Filósofo de [[elea|Elea]] (Magna Grecia), fundador de la escuela eleática, autor de un poema
 filosófico sobre el Ser. Históricamente anterior a Sócrates por una generación; la
 cronología dramática del diálogo (Sócrates ~20 años) situaría su nacimiento hacia 515 a.C.,
 lo cual no coincide con la fecha transmitida por Diógenes Laercio (vía Apolodoro), que
@@ -43,4 +43,4 @@ géneros supremos.
 
 ## Relacionados
 - [[parmenides-(dialogo)]], [[zenon-de-elea]], [[socrates]], [[aristoteles-tirano]],
-  [[extranjero-de-elea]], [[sofista-(dialogo)]], [[el-parricidio-de-parmenides]]
+  [[extranjero-de-elea]], [[sofista-(dialogo)]], [[el-parricidio-de-parmenides]], [[elea]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, politico, atenas]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 510 a.C."
 muerte: "450 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Cim%C3%B3n"
 # Cimón
 
 ## Biografía
-Estadista y general ateniense (c. 510-450 a.C.), hijo de Milcíades, célebre por sus
+Estadista y general [[atenas|ateniense]] (c. 510-450 a.C.), hijo de Milcíades, célebre por sus
 victorias sobre los persas (batalla del Eurimedonte) y por su política de acercamiento a
 Esparta. Fue objeto de ostracismo hacia 461 a.C., en parte por su filolaconismo, aunque
 regresó del destierro años después. Fuente: Wikipedia.
@@ -30,4 +30,5 @@ Sócrates usa para argumentar que el éxito político no implica haber mejorado 
 los ciudadanos gobernados.
 
 ## Relacionados
-- [[gorgias-(dialogo)]], [[temistocles]], [[milciades]], [[pericles]], [[guerras-medicas]]
+- [[gorgias-(dialogo)]], [[temistocles]], [[milciades]], [[pericles]], [[guerras-medicas]],
+  [[atenas]]

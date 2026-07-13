@@ -2,7 +2,7 @@
 type: carta
 tags: [siracusa, autodefensa]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "315a–319e"
 destinatario: "Dionisio II de Siracusa"
@@ -42,3 +42,4 @@ sugieren dependencia de esa fuente.
 ## Relacionados
 - [[carta-vii-(carta)]], [[dionisio-ii]], [[dion]], [[filebo-(dialogo)]],
   [[leyes-(dialogo)]], [[apologia-de-socrates-(dialogo)]], [[fedro-(dialogo)]]
+- [[siracusa]]

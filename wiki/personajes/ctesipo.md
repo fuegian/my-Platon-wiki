@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, joven]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas (demo de Peania)"
@@ -12,7 +12,7 @@ wikipedia:
 # Ctesipo
 
 ## Biografía
-Joven ateniense del demo de Peania, primo de [[menexeno|Menéxeno]] ([[lisis-(dialogo)|Lisis]]
+Joven ateniense del demo de [[atenas|Peania]], primo de [[menexeno|Menéxeno]] ([[lisis-(dialogo)|Lisis]]
 203a, 206d). Reaparece como personaje secundario en otros diálogos platónicos (Eutidemo,
 Fedón). Sin registro histórico independiente más allá de las apariciones platónicas.
 Fuente: los propios diálogos.
@@ -36,4 +36,4 @@ directamente con los hermanos sobre la imposibilidad de mentir/contradecir y ter
 adoptando él mismo, con soltura cómica, el estilo erístico que en un principio rechaza.
 
 ## Relacionados
-- [[socrates]], [[hipotales]], [[menexeno]], [[philia]]
+- [[socrates]], [[hipotales]], [[menexeno]], [[philia]], [[atenas]]

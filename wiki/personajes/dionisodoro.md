@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, sofista, eristica]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Quíos (exiliado luego a Turios)"
@@ -12,7 +12,7 @@ wikipedia:
 # Dionisodoro
 
 ## Biografía
-Sofista itinerante originario de Quíos, hermano mayor de [[eutidemo|Eutidemo]]
+Sofista itinerante originario de [[quios|Quíos]], hermano mayor de [[eutidemo|Eutidemo]]
 (283a), exiliado junto con él en Turios. Según Jenofonte (*Memorables* III 1, 1), fue
 "maestro de estrategia" en Atenas — dato que encaja con el episodio del diálogo (273c) en el
 que se dice que ambos hermanos enseñaban antes la lucha con armas (hoplomaquia) antes de
@@ -34,4 +34,4 @@ páginas de cada falacia en `wiki/argumentos/`. Dentro del par de hermanos, suel
 remata el argumento cuando Eutidemo lo ha iniciado.
 
 ## Relacionados
-- [[eutidemo]], [[clinias]], [[ctesipo]], [[socrates]], [[eutidemo-(dialogo)]], [[eristike]]
+- [[eutidemo]], [[clinias]], [[ctesipo]], [[socrates]], [[eutidemo-(dialogo)]], [[eristike]], [[quios]]

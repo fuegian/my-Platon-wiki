@@ -2,7 +2,7 @@
 type: personaje
 tags: [amigo-de-socrates, historico]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -36,4 +36,4 @@ autocomprensión de Sócrates como el más sabio "porque sabe que no sabe" (ver 
 en el Gorgias como mediador que facilita el inicio del diálogo.
 
 ## Relacionados
-- [[socrates]], [[delfos]], [[sophia]], [[critias]], [[gorgias-(dialogo)]]
+- [[socrates]], [[delfos]], [[sophia]], [[critias]], [[gorgias-(dialogo)]], [[atenas]]

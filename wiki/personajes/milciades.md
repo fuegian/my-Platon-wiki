@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, politico, atenas]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 550 a.C."
 muerte: "489 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Milc%C3%ADades"
 # Milcíades
 
 ## Biografía
-General ateniense (c. 550-489 a.C.), vencedor de la batalla de Maratón (490 a.C.) durante
+General [[atenas|ateniense]] (c. 550-489 a.C.), vencedor de la batalla de Maratón (490 a.C.) durante
 las [[guerras-medicas|Guerras Médicas]]. Tras una expedición fallida posterior contra la isla
 de Paros, fue procesado y multado; según la tradición, estuvo a punto de ser arrojado al
 báratro y murió poco después de una herida no curada. Padre de [[cimon|Cimón]]. Fuente:
@@ -31,4 +31,5 @@ usados por Sócrates (estuvo a punto de ser ejecutado por la misma ciudad que sa
 Maratón).
 
 ## Relacionados
-- [[gorgias-(dialogo)]], [[cimon]], [[temistocles]], [[pericles]], [[guerras-medicas]]
+- [[gorgias-(dialogo)]], [[cimon]], [[temistocles]], [[pericles]], [[guerras-medicas]],
+  [[atenas]]

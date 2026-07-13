@@ -2,7 +2,7 @@
 type: carta
 tags: [autobiografia, siracusa, escritura-filosofica]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "323a–352a"
 destinatario: "los parientes y amigos de Dión"
@@ -109,3 +109,7 @@ directamente, aunque el fracaso real narrado en esta carta ilumina igualmente el
   [[basilike-techne]], [[el-argumento-de-la-obligacion-filosofica-de-gobernar]],
   [[es-preferible-sufrir-injusticia-a-cometerla]], [[carta-viii-(carta)]],
   [[carta-iii-(carta)]], [[leyes-(dialogo)]], [[el-argumento-del-tirano-joven]]
+- [[la-aporia-de-las-formas-de-cosas-viles]]
+- [[orthotes-onomaton]]
+- [[siracusa]], [[tarento]]
+- [[mito-de-theuth]]

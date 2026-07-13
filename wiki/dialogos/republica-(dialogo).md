@@ -2,7 +2,7 @@
 type: dialogo
 tags: [justicia, ciudad-ideal, formas, alma, mito, politica]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos IV - Madrid, Gredos - 1988.pdf]]"
 stephanus: "327a–621d"
 fecha_dramatica: "indeterminada, probablemente década de 420 a.C."
@@ -145,3 +145,14 @@ el diálogo en primera persona, como un relato retrospectivo del día anterior.
   inalienables — contraste explícito hecho por el propio Leyes, no una lectura externa)
 - [[cefalo]], [[polemarco]], [[trasimaco]], [[glaucon]], [[adimanto]], [[lisias]],
   [[agathon]], [[triparticion-del-alma]], [[eidos]]
+- [[argumento-contra-el-flujo-universal]], [[clasificacion-de-regimenes-en-el-politico]],
+  [[el-argumento-del-tirano-joven]], [[la-superioridad-del-conocimiento-sobre-la-ley]]
+  (argumentos de otros diálogos que citan pasajes de República)
+- [[arete]], [[basilike-techne]], [[chorismos]], [[demiurgo]], [[episteme]],
+  [[eristike]], [[eros]], [[khora]], [[khoreia]], [[kosmos]],
+  [[la-educacion-matematica-universal]], [[mimesis]], [[physis]], [[symploke]],
+  [[teatrocracia]], [[theia-mania]] (conceptos desarrollados con pasajes de este diálogo)
+- [[el-consejo-nocturno]], [[calcedonia]]
+- [[atlantida]], [[mito-del-carro-alado]], [[mito-del-ciclo-cosmico]],
+  [[mito-escatologico-del-fedon]], [[mito-escatologico-del-gorgias]] (mitos de otros
+  diálogos que comparan su escatología con la de República)

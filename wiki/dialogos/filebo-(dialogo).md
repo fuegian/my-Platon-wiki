@@ -2,7 +2,7 @@
 type: dialogo
 tags: [placer, bien, dialectica, etica]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VI - Madrid, Gredos - 1992.pdf]]"
 stephanus: "11a–67b"
 fecha_dramatica: "indeterminada — sin marco narrativo alguno"
@@ -98,3 +98,5 @@ diálogo por la crítica citada en la introducción de la edición Gredos.
 - [[timeo-(dialogo)|Timeo]] (mismo volumen — el *nous* cósmico aquí esbozado se desarrolla
   plenamente como Demiurgo)
 - [[filebo]], [[protarco]], [[peras-apeiron]], [[to-metrion]]
+- [[la-aporia-de-las-formas-de-cosas-viles]]
+- [[mito-de-prometeo-y-epimeteo]]

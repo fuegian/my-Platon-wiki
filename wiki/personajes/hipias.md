@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, sofista]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 460 a.C."
 muerte:
 lugar_nacimiento: "Élide"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Hipias_de_%C3%89lide"
 # Hipias
 
 ## Biografía
-Sofista griego de Élide (c. 460 a.C. - fecha de muerte incierta), contemporáneo algo más
+Sofista griego de [[elide|Élide]] (c. 460 a.C. - fecha de muerte incierta), contemporáneo algo más
 joven que [[protagoras|Protágoras]]. Célebre por su erudición enciclopédica:
 astronomía, geometría, aritmética, filología, música, mitología, historia, arqueología, y
 además por confeccionar personalmente todo su atuendo. Actuó repetidamente como embajador
@@ -39,4 +39,4 @@ a "trucos" de Sócrates que a una genuina falta de sabiduría de su parte
 "parientes por naturaleza" (337c-d).
 
 ## Relacionados
-- [[socrates]], [[kalon]], [[sofistica]], [[protagoras]], [[prodico]]
+- [[socrates]], [[kalon]], [[sofistica]], [[protagoras]], [[prodico]], [[elide]]

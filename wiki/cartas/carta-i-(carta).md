@@ -2,7 +2,7 @@
 type: carta
 tags: [siracusa]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "309a–310b"
 destinatario: "Dionisio II de Siracusa"
@@ -35,3 +35,4 @@ sugerido que la escribió Dión, igualmente improbable.
 
 ## Relacionados
 - [[carta-vii-(carta)]], [[dionisio-ii]]
+- [[siracusa]]

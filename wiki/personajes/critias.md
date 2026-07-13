@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, pariente-de-platon, treinta-tiranos]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 460 a.C."
 muerte: "403 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Critias"
 # Critias
 
 ## Biografía
-Político, orador y poeta ateniense (c. 460-403 a.C.), pariente de Platón por parte de
+Político, orador y poeta [[atenas|ateniense]] (c. 460-403 a.C.), pariente de Platón por parte de
 madre (primo de Perictíone). Discípulo de Sócrates y de los sofistas, fue el más duro y
 extremista de los Treinta Tiranos, el gobierno oligárquico impuesto por Esparta en 404
 a.C. Murió en 403 a.C. combatiendo contra los demócratas de Trasíbulo que restauraron la
@@ -58,4 +58,4 @@ Timeo/Critias.
 ## Relacionados
 - [[carmides]], [[socrates]], [[sophrosyne]], [[los-treinta-tiranos]],
   [[la-guerra-del-peloponeso]], [[critias-el-viejo]], [[quien-es-critias-en-timeo-critias]],
-  [[erixias]], [[erixias-(dialogo-apocrifo)]], [[carta-vii-(carta)]]
+  [[erixias]], [[erixias-(dialogo-apocrifo)]], [[carta-vii-(carta)]], [[atenas]]

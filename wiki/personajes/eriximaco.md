@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, medico]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Erixímaco
 
 ## Biografía
-Médico ateniense, hijo de Acúmeno (también médico). Fuente: el propio diálogo.
+Médico [[atenas|ateniense]], hijo de Acúmeno (también médico). Fuente: el propio diálogo.
 
 ## Apariciones
 - [[banquete-(dialogo)|Banquete]] 176a-178a, 185c-188e — propone el juego de hacer
@@ -30,4 +30,4 @@ cosmológico —aquí, el doble Eros como armonía de opuestos—, extendiendo s
 cautela metodológica una distinción originalmente ética a la física y la medicina.
 
 ## Relacionados
-- [[pausanias]], [[aristofanes]], [[eros]], [[banquete-(dialogo)]]
+- [[pausanias]], [[aristofanes]], [[eros]], [[banquete-(dialogo)]], [[atenas]]

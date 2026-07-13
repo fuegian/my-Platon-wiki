@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, prision, temprano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "43a–54e"
 fecha_dramatica: "399 a.C. (pocos días antes de la ejecución de Sócrates)"
@@ -49,3 +49,4 @@ implícito que concluye que huir sería injusto.
 ## Relacionados
 - [[apologia-de-socrates-(dialogo)]], [[eutifron-(dialogo)]]
 - [[criton]], [[socrates]], [[atenas]]
+- [[physis]]

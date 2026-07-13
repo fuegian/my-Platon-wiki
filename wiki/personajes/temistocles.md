@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, politico, atenas]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 524 a.C."
 muerte: "459 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Tem%C3%ADstocles"
 # Temístocles
 
 ## Biografía
-Estadista y general ateniense (c. 524-459 a.C.), artífice de la estrategia naval que
+Estadista y general [[atenas|ateniense]] (c. 524-459 a.C.), artífice de la estrategia naval que
 condujo a la victoria griega en Salamina (480 a.C.) durante las [[guerras-medicas|Guerras
 Médicas]] y responsable del impulso a la flota ateniense y a la construcción de las
 murallas del Pireo. Terminó sus días desterrado de Atenas por ostracismo y refugiado, según
@@ -36,4 +36,4 @@ equivale a poseer o transmitir virtud genuina.
 
 ## Relacionados
 - [[menon-(dialogo)]], [[gorgias-(dialogo)]], [[aristides]], [[cimon]], [[milciades]], [[pericles]],
-  [[guerras-medicas]], [[anito]]
+  [[guerras-medicas]], [[anito]], [[atenas]]

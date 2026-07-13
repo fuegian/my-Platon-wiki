@@ -2,7 +2,7 @@
 type: dialogo
 tags: [atlantida, mito, historia, politica]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VI - Madrid, Gredos - 1992.pdf]]"
 stephanus: "106a–121c (INCOMPLETO)"
 fecha_dramatica: "continuación inmediata del Timeo, mismo día"
@@ -81,3 +81,4 @@ heredados en la familia de Critias).
 - [[carmides-(dialogo)|Cármides]] (el personaje Critias — relación de identidad sin
   resolver, ver [[quien-es-critias-en-timeo-critias]])
 - [[atlantida]], [[critias-el-viejo]]
+- [[siracusa]]

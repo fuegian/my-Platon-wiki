@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Anagirunte (Atenas)"
@@ -12,7 +12,7 @@ wikipedia:
 # Demódoco
 
 ## Biografía
-Padre de [[teages|Téages]], del demo de Anagirunte. Sin registro histórico independiente
+Padre de [[teages|Téages]], del demo de [[atenas|Anagirunte]]. Sin registro histórico independiente
 más allá de las apariciones platónicas (posiblemente el estratego homónimo citado por
 Tucídides, no confirmado). Fuente: los propios diálogos.
 
@@ -28,4 +28,4 @@ No sostiene tesis propia; funciona como el padre preocupado que abre la indagaci
 qué tipo de saber puede realmente transmitir Sócrates.
 
 ## Relacionados
-- [[teages]], [[socrates]], [[teages-(dialogo-dudoso)]], [[demodoco-(dialogo-apocrifo)]]
+- [[teages]], [[socrates]], [[teages-(dialogo-dudoso)]], [[demodoco-(dialogo-apocrifo)]], [[atenas]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, eleata, anonimo]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Elea"
@@ -36,4 +36,4 @@ definir positivamente al sofista como productor de imágenes falsas mediante el 
 
 ## Relacionados
 - [[parmenides]], [[zenon-de-elea]], [[teeteto]], [[joven-socrates]],
-  [[sofista-(dialogo)]], [[politico-(dialogo)]], [[el-parricidio-de-parmenides]]
+  [[sofista-(dialogo)]], [[politico-(dialogo)]], [[el-parricidio-de-parmenides]], [[elea]]

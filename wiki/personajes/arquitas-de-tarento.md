@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, pitagorico, matematico, estadista]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento: "c. 435 a.C."
 muerte: "c. 347 a.C."
 lugar_nacimiento: "Tarento"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Arquitas_de_Tarento"
 # Arquitas de Tarento
 
 ## Biografía
-Filósofo, matemático y estadista pitagórico (c. 435-347 a.C.), gobernante de Tarento;
+Filósofo, matemático y estadista pitagórico (c. 435-347 a.C.), gobernante de [[tarento|Tarento]];
 figura clave en la salvación de Platón durante su tercer viaje a Sicilia, al enviar un
 barco tarentino que lo rescató de una situación de peligro. Fuente: Wikipedia y las Cartas
 de Platón.
@@ -35,4 +35,4 @@ mando funciona como contraste implícito con la Siracusa de los Dionisios.
 
 ## Relacionados
 - [[carta-vii-(carta)]], [[carta-ii-(carta)]], [[carta-ix-(carta)]],
-  [[carta-xii-(carta)]], [[dion]], [[espeusipo]]
+  [[carta-xii-(carta)]], [[dion]], [[espeusipo]], [[tarento]]

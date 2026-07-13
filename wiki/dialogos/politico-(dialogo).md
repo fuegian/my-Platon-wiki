@@ -2,7 +2,7 @@
 type: dialogo
 tags: [politica, dialectica, mito, regimenes]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos V - Madrid, Gredos - 1988.pdf]]"
 stephanus: "257a–311c"
 fecha_dramatica: "399 a.C. (continuación directa del Sofista, mismo día)"
@@ -96,3 +96,8 @@ Continuación inmediata del Sofista: mismo lugar y día.
   simultáneamente y aquí alternan)
 - [[joven-socrates]], [[extranjero-de-elea]], [[mito-del-ciclo-cosmico]],
   [[basilike-techne]], [[symploke]], [[paradeigma]], [[to-metrion]]
+- [[busqueda-del-arte-regio]], [[el-argumento-de-la-mezcla-constitucional]]
+- [[demiurgo]], [[dialectica]], [[protreptikos]]
+- [[el-consejo-nocturno]]
+- [[cirene]], [[elea]]
+- [[atlantida]]

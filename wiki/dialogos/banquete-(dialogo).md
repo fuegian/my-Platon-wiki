@@ -2,7 +2,7 @@
 type: dialogo
 tags: [eros, belleza, formas, mito, simposio]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos III - Madrid, Gredos - 2008.pdf]]"
 stephanus: "172a–223d"
 fecha_dramatica: "416 a.C. (victoria de Agatón en las Grandes Dionisias)"
@@ -102,3 +102,5 @@ tres años de trato con Sócrates) y que verificó los detalles con el propio S�
   es antecedente directo de la Forma del Bien en República VI-VII, diálogo aún no ingerido)
 - [[diotima]], [[aristodemo]], [[apolodoro]], [[eros]], [[daimon]], [[kalon]],
   [[mito-del-androgino]], [[simposio]]
+- [[chorismos]], [[eidos]], [[khora]], [[mayeutica]]
+- [[mantinea]]

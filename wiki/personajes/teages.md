@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -29,4 +29,4 @@ distinguir esa ambición de la de gobernar por consentimiento — su búsqueda q
 final, condicionada por completo al capricho del daimonion de Sócrates.
 
 ## Relacionados
-- [[demodoco]], [[socrates]], [[daimon]], [[teages-(dialogo-dudoso)]]
+- [[demodoco]], [[socrates]], [[daimon]], [[teages-(dialogo-dudoso)]], [[atenas]]

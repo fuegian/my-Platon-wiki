@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, joven]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Menéxeno
 
 ## Biografía
-Adolescente ateniense, hijo de Demofonte, amigo íntimo de [[lisis|Lisis]] y
+Adolescente [[atenas|ateniense]], hijo de Demofonte, amigo íntimo de [[lisis|Lisis]] y
 primo de [[ctesipo|Ctesipo]] ([[lisis-(dialogo)|Lisis]] 206d). Además de en este diálogo, Platón le
 da nombre a otro diálogo (el [[menexeno-(dialogo)|Menéxeno]], donde aparece ya adulto). Sin registro
 histórico independiente. Fuente: los propios diálogos.
@@ -37,4 +37,4 @@ dos ama, ninguno de los dos sería propiamente "amigo" en sentido recíproco (21
 Sócrates.
 
 ## Relacionados
-- [[socrates]], [[lisis]], [[ctesipo]], [[philia]], [[menexeno-(dialogo)]]
+- [[socrates]], [[lisis]], [[ctesipo]], [[philia]], [[menexeno-(dialogo)]], [[atenas]]

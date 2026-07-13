@@ -2,7 +2,7 @@
 type: dialogo
 tags: [retorica, historia-ateniense, parodia, oratoria-funebre]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos II - Madrid, Gredos - 2008.pdf]]"
 stephanus: "234a–249c"
 fecha_dramatica: "deliberadamente imposible — anacronismo consciente (ver más abajo)"
@@ -125,5 +125,7 @@ ingerido).
 - [[protagoras-(dialogo)|Protágoras]] 315a-b, 343a-b
 - [[republica-(dialogo)|República]], [[fedon-(dialogo)|Fedón]], [[sofista-(dialogo)|Sofista]], [[critias-(dialogo)|Critias]],
   [[banquete-(dialogo)|Banquete]], [[leyes-(dialogo)|Leyes]] (diálogos aún no ingeridos)
+- [[philia]]
+- [[leontinos]], [[mileto]]
 - [[socrates]], [[menexeno]], [[aspasia]], [[pericles]], [[guerras-medicas]],
   [[guerra-de-corinto]], [[la-guerra-del-peloponeso]], [[los-treinta-tiranos]], [[atenas]]

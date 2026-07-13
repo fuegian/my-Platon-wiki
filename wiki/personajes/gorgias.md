@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, sofista, retorica]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 485 a.C."
 muerte: "c. 380 a.C."
 lugar_nacimiento: "Leontinos, Sicilia"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Gorgias"
 # Gorgias
 
 ## Biografía
-Retórico y sofista griego (c. 485-380 a.C.) nacido en Leontinos, Sicilia; se le atribuye
+Retórico y sofista griego (c. 485-380 a.C.) nacido en [[leontinos|Leontinos]], Sicilia; se le atribuye
 una vida extraordinariamente larga (más de cien años según la tradición). En 427 a.C. llegó
 a Atenas como embajador de su ciudad natal para pedir ayuda contra Siracusa, y su estilo
 oratorio causó una fuerte impresión en el público ateniense. Se le atribuyen tratados como
@@ -46,4 +46,4 @@ sentido peyorativo sino como un maestro distinguido de retórica, distinto de la
 
 ## Relacionados
 - [[gorgias-(dialogo)]], [[polo]], [[calicles]], [[socrates]], [[sofistica]],
-  [[retorica-como-adulacion]], [[filebo-(dialogo)]], [[protarco]]
+  [[retorica-como-adulacion]], [[filebo-(dialogo)]], [[protarco]], [[leontinos]]

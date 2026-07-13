@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, matematico]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Cirene"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Te%C3%B3doro_de_Cirene"
 # Teodoro de Cirene
 
 ## Biografía
-Geómetra de Cirene, maestro de [[teeteto|Teeteto]] y probablemente también de Platón.
+Geómetra de [[cirene|Cirene]], maestro de [[teeteto|Teeteto]] y probablemente también de Platón.
 Amigo de Protágoras, aunque aclara no ser responsable de su doctrina. Fuente: el propio
 diálogo y Wikipedia.
 
@@ -34,4 +34,4 @@ teoría del flujo universal que Sócrates refuta en el cuerpo del diálogo.
 
 ## Relacionados
 - [[teeteto]], [[socrates]], [[teeteto-(dialogo)]], [[extranjero-de-elea]],
-  [[sofista-(dialogo)]], [[politico-(dialogo)]]
+  [[sofista-(dialogo)]], [[politico-(dialogo)]], [[cirene]]

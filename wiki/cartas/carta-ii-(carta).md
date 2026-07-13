@@ -2,7 +2,7 @@
 type: carta
 tags: [doctrinas-no-escritas, siracusa]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "310b–315a"
 destinatario: "Dionisio II de Siracusa"
@@ -42,3 +42,4 @@ respecto de una visita a Olimpia.
 ## Relacionados
 - [[carta-vii-(carta)]], [[dionisio-ii]], [[arquitas-de-tarento]], [[espeusipo]],
   [[republica-(dialogo)]], [[filebo-(dialogo)]]
+- [[siracusa]], [[tarento]]

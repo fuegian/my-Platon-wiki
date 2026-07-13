@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, pitagorico]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Fliunte"
@@ -12,7 +12,7 @@ wikipedia:
 # Equécrates
 
 ## Biografía
-Filósofo pitagórico de Fliunte, ciudad del Peloponeso al suroeste de Corinto, perteneciente
+Filósofo pitagórico de [[fliunte|Fliunte]], ciudad del Peloponeso al suroeste de Corinto, perteneciente
 al círculo fundado por Éurito de Tarento, discípulo a su vez de Filolao. Fuente: el propio
 diálogo y notas de la edición Gredos.
 
@@ -30,4 +30,4 @@ un pitagórico quien escuche con más atención la refutación de la doctrina de
 propia de su propia escuela.
 
 ## Relacionados
-- [[fedon]], [[simmias]], [[cebes]], [[fedon-(dialogo)]]
+- [[fedon]], [[simmias]], [[cebes]], [[fedon-(dialogo)]], [[fliunte]]

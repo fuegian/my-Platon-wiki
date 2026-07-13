@@ -2,7 +2,7 @@
 type: personaje
 tags: [testigo, discipulo-de-socrates]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Cidatenón"
@@ -12,7 +12,7 @@ wikipedia:
 # Aristodemo
 
 ## Biografía
-Ateniense del demo de Cidatenón, "hombre bajito, siempre descalzo" (173b), admirador
+Ateniense del demo de [[atenas|Cidatenón]], "hombre bajito, siempre descalzo" (173b), admirador
 devoto de Sócrates. Fuente: el propio diálogo.
 
 ## Apariciones
@@ -29,4 +29,4 @@ primera mano en la cadena de transmisión oral que estructura el diálogo (Arist
 Apolodoro → Glaucón / el lector).
 
 ## Relacionados
-- [[socrates]], [[apolodoro]], [[banquete-(dialogo)]]
+- [[socrates]], [[apolodoro]], [[banquete-(dialogo)]], [[atenas]]

@@ -2,7 +2,7 @@
 type: carta
 tags: [arquitas, doctrinas-no-escritas]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "359c–359d"
 destinatario: "Arquitas de Tarento"
@@ -29,3 +29,4 @@ contenido para juzgar autenticidad.
 
 ## Relacionados
 - [[arquitas-de-tarento]], [[carta-ii-(carta)]]
+- [[tarento]]

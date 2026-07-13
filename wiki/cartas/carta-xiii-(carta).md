@@ -2,7 +2,7 @@
 type: carta
 tags: [siracusa, domestico, disputada]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "360a–363e"
 destinatario: "Dionisio II de Siracusa"
@@ -39,3 +39,4 @@ quien le preste dinero.
 ## Relacionados
 - [[dionisio-ii]], [[dion]], [[espeusipo]], [[fedon-(dialogo)]], [[arquitas-de-tarento]],
   [[carta-ii-(carta)]]
+- [[siracusa]]

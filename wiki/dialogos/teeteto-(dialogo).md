@@ -2,7 +2,7 @@
 type: dialogo
 tags: [conocimiento, epistemologia, mayeutica, relativismo]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos V - Madrid, Gredos - 1988.pdf]]"
 stephanus: "142a–210d"
 fecha_dramatica: "399 a.C. (poco antes del juicio de Sócrates; marco narrativo posterior, tras su muerte)"
@@ -92,3 +92,6 @@ al Pórtico del Rey a responder la acusación de Meleto.
   directa — mismos interlocutores, fecha consecutiva)
 - [[euclides-de-megara]], [[terpsion]], [[teodoro-de-cirene]], [[teeteto]], [[mayeutica]],
   [[episteme]]
+- [[el-argumento-del-discurso-falso]], [[falacia-de-la-imposibilidad-de-mentir]]
+- [[dios-es-la-medida-de-todas-las-cosas]], [[la-educacion-matematica-universal]]
+- [[megara]]

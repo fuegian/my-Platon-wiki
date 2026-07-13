@@ -2,7 +2,7 @@
 type: personaje
 tags: [academia, macedonia]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Eubea"
@@ -12,7 +12,7 @@ wikipedia:
 # Eufreo
 
 ## Biografía
-Discípulo de Platón, nativo de Eubea, enviado por este a la corte de
+Discípulo de Platón, nativo de [[eubea|Eubea]], enviado por este a la corte de
 [[perdicas-iii|Perdicas III]] de Macedonia como consejero político en su lugar. Fuente:
 Carta V.
 
@@ -25,4 +25,4 @@ No desarrolla tesis propia en el texto disponible; funciona como el consejero fi
 que Platón envía en su lugar.
 
 ## Relacionados
-- [[perdicas-iii]], [[carta-v-(carta)]]
+- [[perdicas-iii]], [[carta-v-(carta)]], [[eubea]]

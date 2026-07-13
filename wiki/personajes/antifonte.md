@@ -2,7 +2,7 @@
 type: personaje
 tags: [medio-hermano-de-platon]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -30,4 +30,5 @@ en la familia de Platón (medio hermano) lo distingue de Glaucón y Adimanto, in
 directos de Sócrates en República.
 
 ## Relacionados
-- [[glaucon]], [[adimanto]], [[pitodoro]], [[cefalo-de-clazomenas]], [[parmenides-(dialogo)]]
+- [[glaucon]], [[adimanto]], [[pitodoro]], [[cefalo-de-clazomenas]], [[parmenides-(dialogo)]],
+  [[atenas]]

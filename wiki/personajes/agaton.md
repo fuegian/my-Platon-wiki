@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, poeta-tragico]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 448 a.C."
 muerte: "c. 401 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Agat%C3%B3n"
 # Agatón
 
 ## Biografía
-Poeta trágico ateniense (c. 448-401 a.C.), célebre por su innovación formal (coros no
+Poeta trágico [[atenas|ateniense]] (c. 448-401 a.C.), célebre por su innovación formal (coros no
 ligados a la trama) y su estilo ornamentado, de influencia gorgiana. Ganó su primera
 victoria en las Grandes Dionisias en 416 a.C. (ocasión de este banquete) y se marchó hacia
 405 a.C. a la corte de Arquelao de Macedonia, donde murió. Fuente: Wikipedia.
@@ -39,4 +39,4 @@ necesariamente carece de ellos en vez de poseerlos (ver [[refutacion-de-agaton]]
 
 ## Relacionados
 - [[pausanias]], [[aristofanes]], [[socrates]], [[refutacion-de-agaton]],
-  [[banquete-(dialogo)]], [[protagoras-(dialogo)]]
+  [[banquete-(dialogo)]], [[protagoras-(dialogo)]], [[atenas]]

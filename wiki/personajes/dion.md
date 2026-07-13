@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, siracusano, discipulo]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento: "c. 408 a.C."
 muerte: "354 a.C."
 lugar_nacimiento: "Siracusa"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Di%C3%B3n_de_Siracusa"
 # Dión
 
 ## Biografía
-Político siracusano (c. 408-354 a.C.), cuñado y sobrino de [[dionisio-i|Dionisio I]].
+Político [[siracusa|siracusano]] (c. 408-354 a.C.), cuñado y sobrino de [[dionisio-i|Dionisio I]].
 Conoció a Platón en el primer viaje de este a Sicilia (~388 a.C.) y adoptó con entusiasmo
 una vida dedicada a la filosofía y la virtud. Tras la muerte de Dionisio I, esperanzado con
 la conversión filosófica de [[dionisio-ii|Dionisio II]], persuadió a Platón de volver a
@@ -39,4 +39,4 @@ Platón consideró siempre superficial.
 
 ## Relacionados
 - [[dionisio-i]], [[dionisio-ii]], [[carta-vii-(carta)]], [[carta-viii-(carta)]],
-  [[heraclides]], [[teodotes]]
+  [[heraclides]], [[teodotes]], [[siracusa]]

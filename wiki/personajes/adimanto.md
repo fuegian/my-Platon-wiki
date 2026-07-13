@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, hermano-de-platon]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -31,4 +31,4 @@ metodológica: cualquier defensa de la justicia que dependa de recompensas exter
 alma que la posee.
 
 ## Relacionados
-- [[glaucon]], [[trasimaco]], [[socrates]], [[republica-(dialogo)]]
+- [[glaucon]], [[trasimaco]], [[socrates]], [[republica-(dialogo)]], [[atenas]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [acusador, historico]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas (demo de Píteo)"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Meleto"
 # Meleto
 
 ## Biografía
-Ateniense joven y poco conocido del demo de Píteo, descrito por Sócrates como de pelo
+Ateniense joven y poco conocido del demo de [[atenas|Píteo]], descrito por Sócrates como de pelo
 largo, poca barba y nariz aguileña ([[eutifron-(dialogo)|Eutifrón]] 2b). Presentó formalmente la
 acusación de impiedad y corrupción de la juventud contra Sócrates en 399 a.C., aunque
 Sócrates sugiere que actuaba movido por otros (los poetas, cuyos intereses dice representar
@@ -32,4 +32,4 @@ Sócrates. En su breve interrogatorio en la Apología, se muestra incapaz de sos
 coherencia los cargos que él mismo ha presentado.
 
 ## Relacionados
-- [[socrates]], [[hosiotes]], [[dilema-de-eutifron]]
+- [[socrates]], [[hosiotes]], [[dilema-de-eutifron]], [[atenas]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte: "404/403 a.C. (ejecutado por los Treinta Tiranos)"
 lugar_nacimiento: "Atenas (metic siracusano)"
@@ -33,4 +33,4 @@ posición que ese diálogo desestima sin rodeos.
 
 ## Relacionados
 - [[cefalo]], [[lisias]], [[trasimaco]], [[socrates]], [[republica-(dialogo)]],
-  [[criton-(dialogo)]]
+  [[criton-(dialogo)]], [[atenas]]

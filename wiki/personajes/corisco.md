@@ -2,7 +2,7 @@
 type: personaje
 tags: [academia]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Escepsis"
@@ -12,7 +12,7 @@ wikipedia:
 # Corisco
 
 ## Biografía
-Discípulo de Platón residente en Escepsis, junto con [[erasto|Erasto]]; padre de Neleo,
+Discípulo de Platón residente en [[escepsis|Escepsis]], junto con [[erasto|Erasto]]; padre de Neleo,
 quien sería discípulo de Aristóteles y Teofrasto. Fuente: Carta VI.
 
 ## Apariciones
@@ -23,4 +23,4 @@ quien sería discípulo de Aristóteles y Teofrasto. Fuente: Carta VI.
 No desarrolla tesis propia en el texto disponible.
 
 ## Relacionados
-- [[erasto]], [[hermias-de-atarnea]], [[carta-vi-(carta)]]
+- [[erasto]], [[hermias-de-atarnea]], [[carta-vi-(carta)]], [[escepsis]]

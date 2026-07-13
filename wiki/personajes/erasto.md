@@ -2,7 +2,7 @@
 type: personaje
 tags: [academia]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Escepsis"
@@ -12,7 +12,7 @@ wikipedia:
 # Erasto
 
 ## Biografía
-Discípulo de Platón residente en Escepsis, junto con [[corisco|Corisco]]. Fuente: Carta VI.
+Discípulo de Platón residente en [[escepsis|Escepsis]], junto con [[corisco|Corisco]]. Fuente: Carta VI.
 
 ## Apariciones
 - [[carta-vi-(carta)|Carta VI]] — destinatario conjunto con Corisco y
@@ -24,4 +24,4 @@ Discípulo de Platón residente en Escepsis, junto con [[corisco|Corisco]]. Fuen
 No desarrolla tesis propia en el texto disponible.
 
 ## Relacionados
-- [[corisco]], [[hermias-de-atarnea]], [[carta-vi-(carta)]]
+- [[corisco]], [[hermias-de-atarnea]], [[carta-vi-(carta)]], [[escepsis]]

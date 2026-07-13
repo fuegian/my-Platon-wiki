@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, tirano, pisistratida]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte: "514 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Hiparco_(hijo_de_Pisístrato)"
 # Hiparco (hijo de Pisístrato)
 
 ## Biografía
-Hijo mayor del tirano [[pisistrato|Pisístrato]], gobernó Atenas junto a su hermano
+Hijo mayor del tirano [[pisistrato|Pisístrato]], gobernó [[atenas|Atenas]] junto a su hermano
 [[hipias-tirano|Hipias]] tras la muerte de su padre; asesinado en 514 a.C. por
 [[harmodio-y-aristogiton|Harmodio y Aristogitón]]. Muy anterior a la Guerra del
 Peloponeso — no hay conexión cronológica directa con ese evento. Fuente: Wikipedia y el
@@ -34,4 +34,4 @@ Gredos considera "evidentemente irónico".
 
 ## Relacionados
 - [[hiparco-(dialogo-dudoso)]], [[pisistrato]], [[hipias-tirano]],
-  [[harmodio-y-aristogiton]]
+  [[harmodio-y-aristogiton]], [[atenas]]

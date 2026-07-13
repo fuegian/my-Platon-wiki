@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, retorica]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Acragante (Agrigento), Sicilia"
@@ -12,7 +12,7 @@ wikipedia:
 # Polo
 
 ## Biografía
-Discípulo joven y apasionado de [[gorgias|Gorgias]], natural de Acragante
+Discípulo joven y apasionado de [[gorgias|Gorgias]], natural de [[acragante|Acragante]]
 (Agrigento) en Sicilia. Se le atribuye un tratado escrito sobre retórica (mencionado en
 [[gorgias-(dialogo)|Gorgias]] 462b). Fuera de este diálogo solo es mencionado en Fedro 267c, donde se
 le atribuyen ciertas figuras de estilo retórico (repeticiones, sentencias, imágenes). No
@@ -39,4 +39,5 @@ articulada y radical tras la salida de Polo de la discusión.
 
 ## Relacionados
 - [[gorgias-(dialogo)]], [[gorgias]], [[calicles]], [[arquelao]], [[socrates]],
-  [[es-preferible-sufrir-injusticia-a-cometerla]], [[no-pagar-el-castigo-es-peor-que-pagarlo]]
+  [[es-preferible-sufrir-injusticia-a-cometerla]], [[no-pagar-el-castigo-es-peor-que-pagarlo]],
+  [[acragante]]

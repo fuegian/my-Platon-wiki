@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, definicion, aporetico, temprano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "203a–223b"
 fecha_dramatica: "incierta"
@@ -53,3 +53,5 @@ examinadas sobrevive.
 ## Relacionados
 - [[carmides-(dialogo)]], [[laques-(dialogo)]] (mismo patrón estructural: definición fallida de una virtud/concepto)
 - [[lisis]], [[menexeno-(dialogo)]], [[hipotales]], [[ctesipo]], [[philia]]
+- [[kalon]]
+- [[atenas]], [[liceo]]

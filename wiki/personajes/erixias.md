@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Estiria (Ática)"
@@ -12,7 +12,7 @@ wikipedia:
 # Erixias
 
 ## Biografía
-De Estiria, demo de la tribu Pandiónida; conocido únicamente por el diálogo apócrifo que
+De [[atenas|Estiria]], demo de la tribu Pandiónida; conocido únicamente por el diálogo apócrifo que
 lleva su nombre, sin mención en ningún otro texto platónico. Fuente: el propio diálogo.
 
 ## Apariciones
@@ -27,4 +27,4 @@ Defensor del sentido común pre-filosófico sobre la riqueza (cuanto más, mejor
 sistemáticamente por el arbitraje conjunto de Sócrates y Critias.
 
 ## Relacionados
-- [[critias]], [[socrates]], [[erasistrato]], [[erixias-(dialogo-apocrifo)]]
+- [[critias]], [[socrates]], [[erasistrato]], [[erixias-(dialogo-apocrifo)]], [[atenas]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, comediografo]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento: "c. 446 a.C."
 muerte: "c. 386 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Arist%C3%B3fanes"
 # Aristófanes
 
 ## Biografía
-Comediógrafo ateniense (c. 446-386 a.C.), el más célebre representante conservado de la
+Comediógrafo [[atenas|ateniense]] (c. 446-386 a.C.), el más célebre representante conservado de la
 comedia antigua; autor de *Las Nubes* (423 a.C.), donde caricaturiza a Sócrates como
 sofista y "pensador de las nubes" — dato que hace irónica y notable su presencia cordial
 junto a Sócrates en este banquete. Fuente: Wikipedia.
@@ -34,4 +34,5 @@ Agatón— intenta explicar qué *es* Eros mediante una narración fantástica q
 y una genuina intuición filosófica sobre el amor como búsqueda de completud perdida.
 
 ## Relacionados
-- [[agaton]], [[eriximaco]], [[mito-del-androgino]], [[eros]], [[banquete-(dialogo)]]
+- [[agaton]], [[eriximaco]], [[mito-del-androgino]], [[eros]], [[banquete-(dialogo)]],
+  [[atenas]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, matematico]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte: "369 a.C. (de heridas y disentería tras la batalla de Corinto)"
 lugar_nacimiento: "Atenas (demo de Sunio)"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Teeteto_de_Atenas"
 # Teeteto
 
 ## Biografía
-Matemático ateniense (hijo de Eufronio de Sunio), compañero de Platón en la Academia,
+Matemático [[atenas|ateniense]] (hijo de Eufronio de Sunio), compañero de Platón en la Academia,
 creador de la geometría de los sólidos y el primero en desarrollar una teoría de las
 magnitudes inconmensurables. Murió por las heridas y la disentería contraídas en la
 batalla de Corinto. Fuente: Wikipedia y notas de la edición Gredos.
@@ -40,4 +40,4 @@ opinión examinadas en el diálogo.
 
 ## Relacionados
 - [[teodoro-de-cirene]], [[socrates]], [[teeteto-(dialogo)]], [[sofista-(dialogo)]],
-  [[extranjero-de-elea]], [[joven-socrates]]
+  [[extranjero-de-elea]], [[joven-socrates]], [[atenas]]

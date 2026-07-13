@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, definicion, aporetico, temprano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "2a–16a"
 fecha_dramatica: "399 a.C. (poco antes del juicio de Sócrates)"
@@ -48,3 +48,6 @@ aporía cuando Eutifrón se retira con prisa.
 ## Relacionados
 - [[apologia-de-socrates-(dialogo)]], [[criton-(dialogo)]]
 - [[eutifron]], [[meleto]], [[hosiotes]], [[dilema-de-eutifron]]
+- [[episteme]]
+- [[sofistica]]
+- [[atenas]], [[liceo]]

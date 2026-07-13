@@ -2,7 +2,7 @@
 type: dialogo
 tags: [lenguaje, etimologia, formas, heraclito]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos II - Madrid, Gredos - 2008.pdf]]"
 stephanus: "383a–440e"
 fecha_dramatica: "indeterminada"
@@ -105,3 +105,8 @@ etimológica" a haberse "contagiado" de la locuacidad inspirada de Eutifrón. Al
   esbozada aquí se desarrolla plenamente en esos diálogos, aún no ingeridos)
 - [[hermogenes]], [[cratilo]], [[calias]], [[orthotes-onomaton]], [[mimesis]], [[eidos]],
   [[physis]]
+- [[la-autorrefutacion-de-protagoras]]
+- [[anamnesis]], [[dialectica]], [[dios-es-la-medida-de-todas-las-cosas]], [[soma-sema]],
+  [[theia-mania]]
+- [[atenas]]
+- [[mito-de-theuth]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [personaje-mudo, anecdota]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Leoncio
 
 ## Biografía
-Ateniense, hijo de Aglayón. Sin registro histórico independiente. Fuente: el propio
+[[atenas|Ateniense]], hijo de Aglayón. Sin registro histórico independiente. Fuente: el propio
 diálogo.
 
 ## Apariciones
@@ -33,4 +33,4 @@ potencia (el ánimo) capaz de tomar partido contra el propio deseo.
 
 ## Relacionados
 - [[triparticion-del-alma]], [[el-argumento-del-principio-de-no-contradiccion]],
-  [[republica-(dialogo)]]
+  [[republica-(dialogo)]], [[atenas]]

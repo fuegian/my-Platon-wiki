@@ -2,7 +2,7 @@
 type: dialogo
 tags: [eros, retorica, dialectica, mito, alma]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos III - Madrid, Gredos - 2008.pdf]]"
 stephanus: "227a–279c"
 fecha_dramatica: "indeterminada"
@@ -104,3 +104,6 @@ programática que hace notable la excepción de este diálogo.
   en conceptos y argumentos)
 - [[fedro]], [[lisias]], [[isocrates]], [[mito-del-carro-alado]], [[mito-de-theuth]],
   [[theia-mania]], [[dialectica]], [[pharmakon]], [[psicagogia]]
+- [[argumento-contra-el-flujo-universal]], [[el-argumento-cosmologico-de-leyes-x]]
+- [[eidos]], [[eros]]
+- [[mito-de-er]]

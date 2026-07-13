@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, heraclitismo]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Crátilo
 
 ## Biografía
-Ateniense, joven según se desprende del propio diálogo (440d), de carácter terco y —según
+[[atenas|Ateniense]], joven según se desprende del propio diálogo (440d), de carácter terco y —según
 la caracterización del traductor de la edición Gredos— de escasa valía intelectual, aunque
 Aristóteles lo tomó en serio filosóficamente: en *Metafísica* 1010a7-15 dice que Crátilo
 "había renunciado al lenguaje" por ser heraclíteo radical y se limitaba a hacer signos con
@@ -39,4 +39,4 @@ posición: Sócrates lo invita a seguir reflexionando.
 
 ## Relacionados
 - [[socrates]], [[hermogenes]], [[cratilo-(dialogo)]], [[argumento-de-los-dos-cratilos]],
-  [[argumento-contra-el-flujo-universal]], [[orthotes-onomaton]]
+  [[argumento-contra-el-flujo-universal]], [[orthotes-onomaton]], [[atenas]]

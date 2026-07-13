@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, joven]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Hipócrates
 
 ## Biografía
-Joven ateniense, hijo de Apolodoro y hermano de Fasón — no debe confundirse con el médico
+Joven [[atenas|ateniense]], hijo de Apolodoro y hermano de Fasón — no debe confundirse con el médico
 Hipócrates de Cos, al que el propio diálogo alude expresamente como ejemplo distinto
 ([[protagoras-(dialogo)|Protágoras]] 311b-c). Sin registro histórico independiente. Fuente: el
 propio diálogo.
@@ -29,4 +29,4 @@ principio del diálogo para mostrar que ni siquiera sabe bien qué es un sofista
 riesgo somete su alma al confiarla a uno (311e-314b).
 
 ## Relacionados
-- [[socrates]], [[protagoras]], [[calias]], [[sofistica]]
+- [[socrates]], [[protagoras]], [[calias]], [[sofistica]], [[atenas]]

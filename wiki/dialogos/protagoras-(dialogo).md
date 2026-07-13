@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, sofistica, virtud, mito, temprano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "309a–362a"
 fecha_dramatica: "c. 433-432 a.C. (antes de la batalla de Potidea, 432 a.C.)"
@@ -65,3 +65,10 @@ ciencia (y por tanto enseñable); Protágoras, que lo afirmaba, se resiste a esa
 - [[laques-(dialogo)]], [[hipias-menor-(dialogo)]] (comparten el problema del valor y la voluntariedad)
 - [[protagoras]], [[hipias]], [[prodico]], [[critias]], [[alcibiades]],
   [[calias]], [[hipocrates]], [[arete]], [[sofistica]]
+- [[busqueda-del-arte-regio]], [[la-enfermedad-moral-como-involuntaria]] (argumentos de
+  otros diálogos que citan este)
+- [[dano-vs-culpa]], [[hosiotes]], [[kalon]], [[katharsis]], [[metretike]],
+  [[peras-apeiron]], [[physis]], [[sophia]], [[sophrosyne]], [[triparticion-del-alma]]
+- [[la-guerra-del-peloponeso]]
+- [[el-consejo-nocturno]]
+- [[abdera]], [[atenas]], [[ceos]], [[delfos]], [[esparta]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, orador]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Clitofonte
 
 ## Biografía
-Hijo de Aristónimo; orador y político ateniense atestiguado también fuera de la ficción
+Hijo de Aristónimo; orador y político [[atenas|ateniense]] atestiguado también fuera de la ficción
 platónica (asociado a la propuesta oligárquica de 411 a.C. según fuentes históricas
 externas, no desarrollado en el propio diálogo). Fuente: el propio diálogo.
 
@@ -31,4 +31,5 @@ Trasímaco — el propio diálogo lo presenta como testimonio (quizás caricatur
 crítica real al socratismo, posiblemente próxima a la de Antístenes.
 
 ## Relacionados
-- [[trasimaco]], [[socrates]], [[republica-(dialogo)]], [[clitofonte-(dialogo-dudoso)]]
+- [[trasimaco]], [[socrates]], [[republica-(dialogo)]], [[clitofonte-(dialogo-dudoso)]],
+  [[atenas]]

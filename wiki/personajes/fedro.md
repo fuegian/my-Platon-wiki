@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, amante-de-los-discursos]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas (demo de Mirrinunte)"
@@ -12,7 +12,7 @@ wikipedia:
 # Fedro
 
 ## Biografía
-Ateniense del demo de Mirrinunte, hijo de Pitocles. "Amante de los discursos" (*philólogos*)
+Ateniense del demo de [[atenas|Mirrinunte]], hijo de Pitocles. "Amante de los discursos" (*philólogos*)
 hasta memorizar los de sus autores favoritos, en especial los de Lisias. Fuente: los
 propios diálogos.
 
@@ -35,4 +35,4 @@ para pensar, en contraste con la reflexión autónoma que Sócrates encarna — 
 externo de la memoria interior (ver [[mito-de-theuth]]).
 
 ## Relacionados
-- [[socrates]], [[fedro-(dialogo)]], [[banquete-(dialogo)]], [[lisias]]
+- [[socrates]], [[fedro-(dialogo)]], [[banquete-(dialogo)]], [[lisias]], [[atenas]]

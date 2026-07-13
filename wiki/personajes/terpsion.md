@@ -2,7 +2,7 @@
 type: personaje
 tags: [narrador, amigo-de-socrates]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Mégara"
@@ -12,7 +12,7 @@ wikipedia:
 # Terpsión
 
 ## Biografía
-De Mégara; amigo de [[euclides-de-megara|Euclides]], como él presente en la muerte de
+De [[megara|Mégara]]; amigo de [[euclides-de-megara|Euclides]], como él presente en la muerte de
 [[socrates|Sócrates]] (cf. [[fedon-(dialogo)|Fedón]] 59c). Sin más datos biográficos
 independientes — Platón no vuelve a mencionarlo. Fuente: el propio diálogo.
 
@@ -26,4 +26,4 @@ No interviene en el contenido filosófico; funciona como oyente del marco, cuya 
 motiva la lectura completa del diálogo enmarcado.
 
 ## Relacionados
-- [[euclides-de-megara]], [[socrates]], [[teeteto-(dialogo)]]
+- [[euclides-de-megara]], [[socrates]], [[teeteto-(dialogo)]], [[megara]]

@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, poesia, temprano]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "530a–542b"
 fecha_dramatica: "incierta (posiblemente c. 394-391 a.C.)"
@@ -49,3 +49,5 @@ la cadena de anillos imantados por una piedra magnética.
 
 ## Relacionados
 - [[ion]], [[enthousiasmos]], [[sophia]], [[socrates]]
+- [[episteme]], [[theia-mania]]
+- [[efeso]]

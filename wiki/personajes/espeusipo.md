@@ -2,7 +2,7 @@
 type: personaje
 tags: [historico, academia, sobrino-de-platon]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 nacimiento: "c. 407 a.C."
 muerte: "339 a.C."
 lugar_nacimiento: "Atenas"
@@ -33,4 +33,4 @@ doctrinal.
 
 ## Relacionados
 - [[carta-ii-(carta)]], [[carta-xiii-(carta)]], [[definiciones-(dialogo-apocrifo)]],
-  [[arquitas-de-tarento]]
+  [[arquitas-de-tarento]], [[atenas]]

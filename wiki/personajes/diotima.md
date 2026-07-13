@@ -2,7 +2,7 @@
 type: personaje
 tags: [maestra-de-socrates, mantinea]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Mantinea"
@@ -12,7 +12,7 @@ wikipedia:
 # Diotima
 
 ## Biografía
-Mujer de Mantinea (Arcadia), presentada por Sócrates como "mujer sabia en éstas y otras
+Mujer de [[mantinea|Mantinea]] (Arcadia), presentada por Sócrates como "mujer sabia en éstas y otras
 cosas", que en cierta ocasión logró para los atenienses, mediante sacrificios, un
 aplazamiento de diez años de la peste (201d). No hay evidencia histórica independiente de
 su existencia fuera de este diálogo; buena parte de la crítica moderna la considera una
@@ -42,4 +42,4 @@ aún no ingerido) se llamará mayéutica.
 
 ## Relacionados
 - [[socrates]], [[eros]], [[daimon]], [[la-escalera-del-amor]],
-  [[eros-como-deseo-de-inmortalidad]], [[kalon]], [[aspasia]]
+  [[eros-como-deseo-de-inmortalidad]], [[kalon]], [[aspasia]], [[mantinea]]

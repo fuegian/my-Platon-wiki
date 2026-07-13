@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, personaje-mudo]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Melesias
 
 ## Biografía
-Ateniense, hijo de Tucídides (el político, jefe del partido aristocrático rival de
+[[atenas|Ateniense]], hijo de Tucídides (el político, jefe del partido aristocrático rival de
 Pericles — no debe confundirse con el historiador homónimo). Como [[lisimaco|Lisímaco]],
 no igualó la carrera pública de su ilustre padre. Fuente: notas de la edición Gredos al
 diálogo.
@@ -28,4 +28,4 @@ preocupación compartida de dos padres de familias ilustres cuyos hijos corren e
 no estar a la altura de sus abuelos.
 
 ## Relacionados
-- [[lisimaco]], [[nicias]], [[laques]], [[andreia]]
+- [[lisimaco]], [[nicias]], [[laques]], [[andreia]], [[atenas]]

@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, historico, estratego]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte: "418 a.C."
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia: "https://es.wikipedia.org/wiki/Laques_(militar)"
 # Laques
 
 ## Biografía
-General ateniense, muerto en 418 a.C. en la batalla de Mantinea. Combatió junto a Sócrates
+General [[atenas|ateniense]], muerto en 418 a.C. en la batalla de Mantinea. Combatió junto a Sócrates
 en la retirada de Delión (424 a.C.), episodio que elogia directamente en el diálogo que
 lleva su nombre ([[laques-(dialogo)|Laques]] 181a-b). Fuente: Wikipedia y notas de la edición Gredos.
 
@@ -42,4 +42,4 @@ una definición coherente del valor ante el examen socrático. Es descrito como 
 vehemente y elemental, en contraste con la cultura refinada de Nicias.
 
 ## Relacionados
-- [[nicias]], [[lisimaco]], [[melesias]], [[andreia]], [[la-guerra-del-peloponeso]]
+- [[nicias]], [[lisimaco]], [[melesias]], [[andreia]], [[la-guerra-del-peloponeso]], [[atenas]]

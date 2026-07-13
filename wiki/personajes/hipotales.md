@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor, joven]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-12
 nacimiento:
 muerte:
 lugar_nacimiento: "Atenas"
@@ -12,7 +12,7 @@ wikipedia:
 # Hipotales
 
 ## Biografía
-Joven ateniense, hijo de Jerónimo, mayor que [[lisis|Lisis]] y perdidamente
+Joven [[atenas|ateniense]], hijo de Jerónimo, mayor que [[lisis|Lisis]] y perdidamente
 enamorado de él ([[lisis-(dialogo)|Lisis]] 204b-206c). Sin registro histórico independiente. Fuente:
 el propio diálogo.
 
@@ -30,4 +30,4 @@ enamoramiento no correspondido y el mal manejo retórico del cortejo, en contras
 método socrático de acercamiento indirecto.
 
 ## Relacionados
-- [[socrates]], [[lisis]], [[ctesipo]], [[philia]]
+- [[socrates]], [[lisis]], [[ctesipo]], [[philia]], [[atenas]]

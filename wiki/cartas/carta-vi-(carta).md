@@ -2,7 +2,7 @@
 type: carta
 tags: [academia, atarnea]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-07-12
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "322c–323b"
 destinatario: "Hermias de Atarnea, Erasto y Corisco"
@@ -37,3 +37,4 @@ Wilamowitz, Howald, Geffcken y Pasquali aceptan **solo esta carta** entre las
 
 ## Relacionados
 - [[banquete-(dialogo)]], [[leyes-(dialogo)]], [[carta-ii-(carta)]]
+- [[atarnea]], [[escepsis]]
