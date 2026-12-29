@@ -2,7 +2,7 @@
 type: dialogo
 tags: [codicia, definicion, tirania]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "225a–232c"
 fecha_dramatica: "sin marco narrativo"
@@ -62,3 +62,4 @@ Sin marco narrativo ni escena descrita; comienza abruptamente con la pregunta de
 ## Relacionados
 - [[minos-(dialogo-dudoso)]], [[teages-(dialogo-dudoso)]], [[protagoras-(dialogo)]],
   [[republica-(dialogo)]], [[el-arte-de-medir]], [[hiparco-tirano]]
+- [[los-rivales-(dialogo-dudoso)]]

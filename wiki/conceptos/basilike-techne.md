@@ -2,7 +2,7 @@
 type: concepto
 tags: [politico, politica, eutidemo]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-28
 ---
 
 # Basilikḗ téchnē
@@ -32,7 +32,13 @@ tiránico) toca el mismo problema desde otro ángulo — y llega a la misma conc
 aporética de Eutidemo: ni siquiera los grandes políticos atenienses (Temístocles, Pericles,
 Cimón) pudieron transmitir ese saber a sus propios hijos.
 
+**Afirmado en Los rivales** ([[los-rivales-(dialogo-dudoso)|Los rivales]] 138B–139A,
+dudoso): rey, tirano, político, administrador, amo, sensato y justo ejercen un mismo arte, en
+el que el filósofo debe ser el primero. Coincide con el Político en unificar el gobierno de
+la casa y el de la ciudad, pero no distingue al rey del tirano.
+
 ## Fuentes
+- [[los-rivales-(dialogo-dudoso)]] 138B–139A — un solo arte, propio del filósofo
 - [[eutidemo-(dialogo)]] 291b y ss. — primera mención, sin desarrollo
 - [[teages-(dialogo-dudoso)]] 125a-127a — misma aporía desde el ángulo de la transmisión
   del saber político
@@ -49,3 +55,4 @@ Cimón) pudieron transmitir ese saber a sus propios hijos.
 - [[eutidemo-(dialogo)]], [[politico-(dialogo)]], [[symploke]],
   [[la-superioridad-del-conocimiento-sobre-la-ley]], [[republica-(dialogo)]], [[dialectica]],
   [[teages-(dialogo-dudoso)]], [[teages]]
+- [[los-rivales-(dialogo-dudoso)]], [[el-filosofo-como-pentatlo]]

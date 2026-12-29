@@ -2,7 +2,7 @@
 type: dialogo
 tags: [plegaria, ignorancia, piedad]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "138a–151c"
 fecha_dramatica: "indeterminada"
@@ -69,3 +69,4 @@ otros testigos.
   [[gorgias-(dialogo)]], [[carmides-(dialogo)]], [[fedon-(dialogo)]],
   [[menexeno-(dialogo)]], [[ion-(dialogo)]], [[republica-(dialogo)]], [[leyes-(dialogo)]],
   [[teages-(dialogo-dudoso)]], [[alcibiades]]
+- [[sobre-lo-justo-(dialogo-apocrifo)]]

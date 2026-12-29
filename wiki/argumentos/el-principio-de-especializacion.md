@@ -2,7 +2,7 @@
 type: argumento
 tags: [republica, ciudad-ideal, alma]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-12-28
 ---
 
 # El principio de especialización
@@ -41,3 +41,4 @@ funciones no es arbitraria sino "natural".
 ## Relacionados
 - [[republica-(dialogo)]], [[mito-de-los-metales]], [[triparticion-del-alma]],
   [[el-argumento-de-las-cuatro-virtudes]]
+- [[los-rivales-(dialogo-dudoso)]], [[el-filosofo-como-pentatlo]]

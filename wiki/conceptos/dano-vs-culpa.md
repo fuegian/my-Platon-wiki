@@ -2,7 +2,7 @@
 type: concepto
 tags: [leyes, derecho-penal, responsabilidad]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-28
 ---
 
 # Daño vs. culpa
@@ -41,3 +41,4 @@ voluntariedad aparente, porque eso es lo único operable para un legislador huma
 
 ## Relacionados
 - [[leyes-(dialogo)]], [[el-arte-de-medir]], [[gorgias-(dialogo)]]
+- [[sobre-lo-justo-(dialogo-apocrifo)]], [[la-injusticia-como-ignorancia-del-momento-oportuno]]

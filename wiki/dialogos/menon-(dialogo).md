@@ -2,7 +2,7 @@
 type: dialogo
 tags: [virtud, anamnesis, epistemologia, metodo-hipotetico]
 created: 2026-07-07
-updated: 2026-07-12
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos II - Madrid, Gredos - 2008.pdf]]"
 stephanus: "70a–100c"
 fecha_dramatica: "c. 402 a.C. (poco antes de la partida de Menón hacia la expedición de Ciro el Joven, en la que murió el 401/400 a.C. — dato histórico externo, no explícito en el texto)"
@@ -105,3 +105,4 @@ Atenas. [[menon|Menón]] está de paso, a punto de partir "antes de los misterio
 - [[dialectica]], [[eristike]], [[eros]], [[la-educacion-matematica-universal]]
 - [[el-consejo-nocturno]]
 - [[atenas]], [[larisa]]
+- [[los-rivales-(dialogo-dudoso)]]

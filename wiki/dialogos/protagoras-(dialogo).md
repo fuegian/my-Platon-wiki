@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, sofistica, virtud, mito, temprano]
 created: 2026-07-07
-updated: 2026-07-12
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "309a–362a"
 fecha_dramatica: "c. 433-432 a.C. (antes de la batalla de Potidea, 432 a.C.)"
@@ -72,3 +72,4 @@ ciencia (y por tanto enseñable); Protágoras, que lo afirmaba, se resiste a esa
 - [[la-guerra-del-peloponeso]]
 - [[el-consejo-nocturno]]
 - [[abdera]], [[atenas]], [[ceos]], [[delfos]], [[esparta]]
+- [[sobre-lo-justo-(dialogo-apocrifo)]]

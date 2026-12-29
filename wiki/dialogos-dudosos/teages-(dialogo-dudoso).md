@@ -2,7 +2,7 @@
 type: dialogo
 tags: [daimon, educacion, sabiduria]
 created: 2026-07-08
-updated: 2026-07-12
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "121a–131a"
 fecha_dramatica: "indeterminada"
@@ -72,3 +72,4 @@ Pórtico de Zeus Liberador (junto al Cerámico), sin marco narrativo ulterior.
   [[menon-(dialogo)]], [[carmides-(dialogo)]], [[laques-(dialogo)]],
   [[alcibiades-i-(dialogo-apocrifo)]], [[banquete-(dialogo)]], [[busqueda-del-arte-regio]]
 - [[basilike-techne]], [[eros]]
+- [[los-rivales-(dialogo-dudoso)]]

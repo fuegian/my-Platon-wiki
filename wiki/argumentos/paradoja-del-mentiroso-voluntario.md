@@ -2,7 +2,7 @@
 type: argumento
 tags: [hipias-menor, etica, voluntariedad]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-12-28
 ---
 
 # Paradoja del mentiroso voluntario
@@ -42,3 +42,4 @@ argumento.
 
 ## Relacionados
 - [[hipias]], [[socrates]], [[andreia]], [[el-arte-de-medir]]
+- [[sobre-lo-justo-(dialogo-apocrifo)]], [[la-injusticia-como-ignorancia-del-momento-oportuno]]

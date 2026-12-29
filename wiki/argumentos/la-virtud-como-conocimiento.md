@@ -2,7 +2,7 @@
 type: argumento
 tags: [menon, virtud, epistemologia]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-12-28
 ---
 
 # La virtud como conocimiento
@@ -35,3 +35,4 @@ verdadera (ver [[conocimiento-vs-opinion-verdadera]]).
 ## Relacionados
 - [[menon-(dialogo)]], [[anito]], [[temistocles]], [[aristides]], [[pericles]], [[lisimaco]],
   [[melesias]], [[conocimiento-vs-opinion-verdadera]], [[episteme]]
+- [[la-injusticia-como-ignorancia-del-momento-oportuno]]

@@ -2,7 +2,7 @@
 type: dialogo
 tags: [justicia, ciudad-ideal, formas, alma, mito, politica]
 created: 2026-07-07
-updated: 2026-07-12
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos IV - Madrid, Gredos - 1988.pdf]]"
 stephanus: "327a–621d"
 fecha_dramatica: "indeterminada, probablemente década de 420 a.C."
@@ -156,3 +156,4 @@ el diálogo en primera persona, como un relato retrospectivo del día anterior.
 - [[atlantida]], [[mito-del-carro-alado]], [[mito-del-ciclo-cosmico]],
   [[mito-escatologico-del-fedon]], [[mito-escatologico-del-gorgias]] (mitos de otros
   diálogos que comparan su escatología con la de República)
+- [[los-rivales-(dialogo-dudoso)]], [[sobre-lo-justo-(dialogo-apocrifo)]], [[el-filosofo-como-pentatlo]], [[la-injusticia-como-ignorancia-del-momento-oportuno]]

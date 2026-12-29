@@ -2,7 +2,7 @@
 type: dialogo
 tags: [politica, dialectica, mito, regimenes]
 created: 2026-07-08
-updated: 2026-07-12
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos V - Madrid, Gredos - 1988.pdf]]"
 stephanus: "257a–311c"
 fecha_dramatica: "399 a.C. (continuación directa del Sofista, mismo día)"
@@ -101,3 +101,4 @@ Continuación inmediata del Sofista: mismo lugar y día.
 - [[el-consejo-nocturno]]
 - [[cirene]], [[elea]]
 - [[atlantida]]
+- [[los-rivales-(dialogo-dudoso)]]

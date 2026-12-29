@@ -2,7 +2,7 @@
 type: dialogo
 tags: [virtud, ejercicio-escolar]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "376a–379e"
 fecha_dramatica: "sin marco"
@@ -61,3 +61,4 @@ Sin marco dramático, sin lugar ni ocasión.
 ## Relacionados
 - [[menon-(dialogo)]], [[protagoras-(dialogo)]], [[anamnesis]], [[arete]],
   [[laques-(dialogo)]]
+- [[sobre-lo-justo-(dialogo-apocrifo)]]

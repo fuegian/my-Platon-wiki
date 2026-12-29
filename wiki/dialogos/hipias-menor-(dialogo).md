@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, sofistica, aporetico, temprano]
 created: 2026-07-07
-updated: 2026-07-12
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "363a–376c"
 fecha_dramatica: "incierta"
@@ -53,3 +53,4 @@ dos acepta pero que tampoco logran refutar.
 - [[sophia]]
 - [[sofistica]]
 - [[elide]]
+- [[sobre-lo-justo-(dialogo-apocrifo)]]

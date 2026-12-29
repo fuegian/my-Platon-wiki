@@ -2,7 +2,7 @@
 type: argumento
 tags: [timeo, etica, alma, responsabilidad]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-28
 ---
 
 # La enfermedad moral como involuntaria
@@ -35,3 +35,4 @@ que el Protágoras no ofrecía, y con una consecuencia práctica explícita: la 
 
 ## Relacionados
 - [[timeo-(dialogo)]], [[el-arte-de-medir]], [[triparticion-del-alma]]
+- [[la-injusticia-como-ignorancia-del-momento-oportuno]]

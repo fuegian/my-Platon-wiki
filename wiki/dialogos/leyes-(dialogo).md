@@ -2,7 +2,7 @@
 type: dialogo
 tags: [legislacion, educacion, constitucion, ultima-obra]
 created: 2026-07-08
-updated: 2026-07-12
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VIII - Madrid, Gredos - 1999.pdf]]; [[../../raw/Dialogos Platón/Platón - Diálogos IX - Madrid, Gredos - 1999.pdf]]"
 stephanus: "624a–969d (Libros I–XII, completo)"
 fecha_dramatica: "un día de conversación ininterrumpida, camino de Cnosos a la cueva/santuario de Zeus en Creta"
@@ -192,3 +192,4 @@ fundación de Magnesia.
 - [[eros]], [[physis]], [[teatrocracia]]
 - [[creta]]
 - [[atlantida]]
+- [[sobre-lo-justo-(dialogo-apocrifo)]]

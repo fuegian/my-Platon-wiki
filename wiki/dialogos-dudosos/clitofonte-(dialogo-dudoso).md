@@ -2,7 +2,7 @@
 type: dialogo
 tags: [justicia, protreptico, aporia]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "406a–410e"
 fecha_dramatica: "sin marco narrativo, in medias res"
@@ -75,3 +75,4 @@ Clitofonte.
 ## Relacionados
 - [[clitofonte]], [[trasimaco]], [[republica-(dialogo)]], [[protreptikos]],
   [[eutidemo-(dialogo)]], [[alcibiades-i-(dialogo-apocrifo)]], [[gorgias-(dialogo)]]
+- [[los-rivales-(dialogo-dudoso)]], [[sobre-lo-justo-(dialogo-apocrifo)]], [[la-injusticia-como-ignorancia-del-momento-oportuno]]

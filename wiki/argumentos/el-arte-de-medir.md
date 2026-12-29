@@ -2,7 +2,7 @@
 type: argumento
 tags: [protagoras, hedonismo, akrasia]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-12-28
 ---
 
 # El arte de medir (contra la "derrota por el placer")
@@ -54,3 +54,4 @@ peor.
 ## Relacionados
 - [[metretike]], [[andreia]], [[socrates]], [[protagoras]],
   [[paradoja-del-mentiroso-voluntario]]
+- [[sobre-lo-justo-(dialogo-apocrifo)]], [[la-injusticia-como-ignorancia-del-momento-oportuno]]

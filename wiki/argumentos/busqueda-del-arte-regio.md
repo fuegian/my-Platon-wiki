@@ -2,7 +2,7 @@
 type: argumento
 tags: [eutidemo, protreptico, aporia]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-12-28
 ---
 
 # Búsqueda del arte regio
@@ -43,3 +43,4 @@ aporético típico de los diálogos socráticos tempranos, sin resolución posit
 ## Relacionados
 - [[eutidemo-(dialogo)]], [[argumento-de-los-bienes-y-la-felicidad]], [[protreptikos]],
   [[basilike-techne]], [[politico-(dialogo)]]
+- [[los-rivales-(dialogo-dudoso)]], [[el-filosofo-como-pentatlo]]

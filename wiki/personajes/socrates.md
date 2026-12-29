@@ -2,7 +2,7 @@
 type: personaje
 tags: [interlocutor-principal, historico]
 created: 2026-07-07
-updated: 2026-07-12
+updated: 2026-12-28
 nacimiento: "469 a.C."
 muerte: "399 a.C."
 lugar_nacimiento: "Atenas"
@@ -92,6 +92,10 @@ Cartas, donde no aparece como interlocutor):
   detalle biográfico de todo el corpus
 - [[clitofonte-(dialogo-dudoso)|Clitofonte]] — reprochado por [[clitofonte|Clitofonte]]
   por no explicar positivamente la justicia; único diálogo que cierra sin su réplica
+- [[los-rivales-(dialogo-dudoso)|Los rivales]] — narra una discusión sobre qué es la
+  filosofía; rechaza que sea erudición y la identifica con el arte de gobernar con justicia
+- [[sobre-lo-justo-(dialogo-apocrifo)|Sobre lo justo]] — apócrifo; sostiene ante un anónimo
+  que la injusticia es ignorancia y, por tanto, involuntaria
 - [[sobre-la-virtud-(dialogo-apocrifo)|Sobre la virtud]], [[sisifo-(dialogo-apocrifo)|
   Sísifo]], [[erixias-(dialogo-apocrifo)|Erixias]], [[axioco-(dialogo-apocrifo)|Axíoco]] —
   apócrifos, con Sócrates como interlocutor principal en cada uno
@@ -140,3 +144,4 @@ opinión verdadera para convertirla en saber.
   [[parmenides]], [[teeteto]], [[mayeutica]], [[extranjero-de-elea]], [[protarco]],
   [[timeo-de-locros]], [[critias-el-viejo]], [[demiurgo]], [[alcibiades]], [[teages]],
   [[clitofonte]], [[daimon]], [[atenas]], [[episteme]]
+- [[los-rivales-(dialogo-dudoso)]], [[sobre-lo-justo-(dialogo-apocrifo)]], [[el-filosofo-como-pentatlo]], [[la-injusticia-como-ignorancia-del-momento-oportuno]]

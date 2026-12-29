@@ -537,3 +537,18 @@ Pendiente, no cubierto por este lint: chequeo simétrico equivalente para
 `personajes/` y `autores/` como fuente (el script solo evaluó
 conceptos/argumentos/lugares/mitos/instituciones como origen), y una revisión más fina de
 si cada enlace agregado merece prosa explicativa en vez de quedar como link suelto.
+
+## [2026-12-28] ingreso | Diálogos VII — obras omitidas: Los rivales y Sobre lo justo
+Corrección de la entrada del 2026-07-08: el volumen contiene 14 piezas dudosas/apócrifas, no
+12. Se habían omitido Los rivales (dudoso, 132A–139A, trad. Juan Zaragoza) y Sobre lo justo
+(apócrifo, 372A–375D, trad. Pilar Gómez Cardó). Ambas leídas completas, con sus notas.
+Cotejados los índices o portadas de los nueve volúmenes contra las páginas de la wiki: no
+falta ninguna otra obra. Epínomis no está en ninguno de los nueve archivos.
+
+Creadas: los-rivales-(dialogo-dudoso), sobre-lo-justo-(dialogo-apocrifo),
+el-filosofo-como-pentatlo, la-injusticia-como-ignorancia-del-momento-oportuno.
+
+Tocadas con contenido: sophrosyne, basilike-techne, sophia, to-metrion,
+unidad-de-las-virtudes, delfos, socrates.
+
+Tocadas solo con enlaces en Relacionados: dano-vs-culpa, busqueda-del-arte-regio, el-principio-de-especializacion, el-arte-de-medir, paradoja-del-mentiroso-voluntario, la-enfermedad-moral-como-involuntaria, la-virtud-como-conocimiento, carmides-(dialogo), eutidemo-(dialogo), politico-(dialogo), republica-(dialogo), menon-(dialogo), gorgias-(dialogo), criton-(dialogo), protagoras-(dialogo), hipias-menor-(dialogo), leyes-(dialogo), hiparco-(dialogo-dudoso), teages-(dialogo-dudoso), clitofonte-(dialogo-dudoso), minos-(dialogo-dudoso), alcibiades-ii-(dialogo-dudoso), sobre-la-virtud-(dialogo-apocrifo), erixias-(dialogo-apocrifo).

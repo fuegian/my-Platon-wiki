@@ -2,7 +2,7 @@
 type: concepto
 tags: [virtud, conocimiento, central]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-12-28
 ---
 
 # Sophia
@@ -29,8 +29,15 @@ poseerla sin realmente tenerla:
   omnicomprensivo (sabe de todo, desde astronomía hasta zapatería) pero es refutado en
   ambos diálogos por Sócrates mediante argumentos relativamente simples — una ironía sobre
   la diferencia entre erudición acumulada y sabiduría filosófica.
+- [[los-rivales-(dialogo-dudoso)|Los rivales]] 133C–139A (dudoso): convierte en tema explícito
+  esa diferencia entre erudición y sabiduría. La filosofía no es saber muchas cosas ni
+  conocer todas las artes (ver [[el-filosofo-como-pentatlo]]).
+- [[sobre-lo-justo-(dialogo-apocrifo)|Sobre lo justo]] 375C (apócrifo): identifica sin más
+  sabiduría y justicia, ignorancia e injusticia.
 
 ## Fuentes
+- [[los-rivales-(dialogo-dudoso)]] 133C–139A
+- [[sobre-lo-justo-(dialogo-apocrifo)]] 375C
 - [[apologia-de-socrates-(dialogo)]] 20e-23c
 - [[ion-(dialogo)]] 532c-542a
 - [[protagoras-(dialogo)]] 349b, 332a-333b
@@ -51,3 +58,4 @@ período académico tardío.
 ## Relacionados
 - [[socrates]], [[arete]], [[sophrosyne]], [[enthousiasmos]], [[hipias]],
   [[definiciones-(dialogo-apocrifo)]]
+- [[los-rivales-(dialogo-dudoso)]], [[sobre-lo-justo-(dialogo-apocrifo)]], [[el-filosofo-como-pentatlo]]

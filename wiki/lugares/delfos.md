@@ -2,7 +2,7 @@
 type: lugar
 tags: [santuario, oraculo, apolo]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-12-28
 wikipedia: "https://es.wikipedia.org/wiki/Delfos"
 ---
 
@@ -24,6 +24,9 @@ Fuente: Wikipedia.
   diálogo sobre si la sensatez es "la ciencia de sí mismo".
 - [[protagoras-(dialogo)|Protágoras]] 343a-b: Sócrates atribuye a los Siete Sabios la dedicación
   conjunta de las máximas "conócete a ti mismo" y "nada demasiado" en el templo de Apolo.
+- [[los-rivales-(dialogo-dudoso)|Los rivales]] 138A (dudoso): la inscripción délfica se
+  interpreta como exhortación a practicar la sabiduría y la justicia.
 
 ## Relacionados
 - [[querefonte]], [[socrates]], [[sophrosyne]], [[atenas]]
+- [[los-rivales-(dialogo-dudoso)]]

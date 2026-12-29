@@ -2,7 +2,7 @@
 type: argumento
 tags: [protagoras, laques, carmides, etica]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-12-28
 ---
 
 # La unidad de las virtudes
@@ -56,6 +56,12 @@ subyacente, en términos casi idénticos a la distinción episteme/opinión verd
 [[episteme|Menón]] (97e-98a). Es la única vez en el corpus donde el problema recibe una
 solución de arquitectura política en vez de una respuesta puramente argumentativa.
 
+**En Los rivales** ([[los-rivales-(dialogo-dudoso)|Los rivales]] 137C–138B, dudoso): justicia
+y sensatez se declaran "una misma cosa", porque corregir bien y conocerse a sí mismo y a los
+demás dependen del mismo saber. La identificación se presenta como resultado, no como
+problema.
+
 ## Relacionados
 - [[arete]], [[sophrosyne]], [[andreia]], [[sophia]], [[hosiotes]], [[mito-de-prometeo-y-epimeteo]],
   [[leyes-(dialogo)]], [[el-consejo-nocturno]], [[episteme]]
+- [[los-rivales-(dialogo-dudoso)]]

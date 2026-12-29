@@ -2,7 +2,7 @@
 type: dialogo
 tags: [socratico, definicion, aporetico, temprano]
 created: 2026-07-07
-updated: 2026-07-12
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos I - Madrid, Gredos - 1985.pdf]]"
 stephanus: "153a–176d"
 fecha_dramatica: "c. 429 a.C. (poco después de la batalla de Potidea)"
@@ -58,3 +58,4 @@ socrático.
 - [[carmides]], [[critias]], [[sophrosyne]], [[delfos]], [[los-treinta-tiranos]]
 - [[kalon]]
 - [[atenas]]
+- [[los-rivales-(dialogo-dudoso)]]

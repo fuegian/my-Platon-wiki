@@ -2,7 +2,7 @@
 type: dialogo
 tags: [riqueza, bien-instrumental]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-28
 raw: "[[../../raw/Dialogos Platón/Platón - Diálogos VII - Madrid, Gredos - 2008.pdf]]"
 stephanus: "392a–406a"
 fecha_dramatica: "pórtico de Zeus Liberador, ágora ateniense"
@@ -71,3 +71,4 @@ isla.
 ## Relacionados
 - [[eutidemo-(dialogo)]], [[menon-(dialogo)]], [[critias]], [[calias]],
   [[quien-es-critias-en-timeo-critias]], [[erixias]], [[erasistrato]]
+- [[sobre-lo-justo-(dialogo-apocrifo)]]

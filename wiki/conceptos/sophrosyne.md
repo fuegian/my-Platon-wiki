@@ -2,7 +2,7 @@
 type: concepto
 tags: [virtud, etica, dialogos-tempranos]
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-12-28
 ---
 
 # Sophrosyne
@@ -54,7 +54,14 @@ directa y positiva a la aporía número 4 del Cármides ("saber de uno mismo"): 
 "sensatez" no es un saber reflexivo sobre el propio saber, sino un estado relacional de
 orden entre partes.
 
+**Versión afirmativa en Los rivales** ([[los-rivales-(dialogo-dudoso)|Los rivales]]
+137E–138B, dudoso): conocerse a sí mismo es "ser sabio" (*sophrosyne*, según la introducción
+de la edición) y se identifica sin aporía con la justicia: quien no distingue a los hombres
+buenos de los malos tampoco se conoce a sí mismo. Es la fórmula que el Cármides examina y
+deja sin resolver.
+
 ## Fuentes
+- [[los-rivales-(dialogo-dudoso)]] 137E–138B — autoconocimiento identificado con la justicia
 - [[carmides-(dialogo)]] 159a-176d — desarrollo íntegro del diálogo (aporético)
 - [[protagoras-(dialogo)]] 349b — mencionado como una de las cinco partes de la [[arete]]
 - [[gorgias-(dialogo)]] 504b-507c — el buen orden del alma, en el argumento final contra Calicles
@@ -86,3 +93,4 @@ capa aporética del Cármides. Curiosamente esa misma obra usa "Sensatez" para t
 - [[carmides]], [[critias]], [[arete]], [[andreia]], [[delfos]], [[republica-(dialogo)]],
   [[triparticion-del-alma]], [[el-argumento-de-las-cuatro-virtudes]],
   [[definiciones-(dialogo-apocrifo)]]
+- [[los-rivales-(dialogo-dudoso)]]

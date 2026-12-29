@@ -2,7 +2,7 @@
 type: concepto
 tags: [politico, metodo, medida]
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-28
 ---
 
 # To métrion
@@ -36,7 +36,15 @@ más central y elevado de la medida en todo el corpus ya ingerido: mientras en e
 la justa medida es una condición necesaria para que cualquier arte sea posible, en Filebo
 se convierte en el primer y más alto ingrediente del bien mismo.
 
+**En las obras dudosas y apócrifas**: [[los-rivales-(dialogo-dudoso)|Los rivales]] 134A–E
+aplica la medida a los ejercicios, los alimentos y los conocimientos del alma, pero no
+encuentra quién sea el experto en estos últimos. [[sobre-lo-justo-(dialogo-apocrifo)|Sobre lo
+justo]] 375A hace de lo oportuno (*kairós*) el criterio que separa las acciones justas de las
+injustas; la edición remite allí a Político 283C–285C.
+
 ## Fuentes
+- [[los-rivales-(dialogo-dudoso)]] 134A–E — la medida en los conocimientos
+- [[sobre-lo-justo-(dialogo-apocrifo)]] 375A — la oportunidad como criterio de lo justo
 - [[politico-(dialogo)]] 283b-287b — la distinción medida relativa/absoluta
 - [[filebo-(dialogo)]] 65a-66d — la medida como primer elemento de la jerarquía del bien
 
@@ -50,3 +58,4 @@ se convierte en el primer y más alto ingrediente del bien mismo.
 ## Relacionados
 - [[politico-(dialogo)]], [[symploke]], [[paradeigma]], [[filebo-(dialogo)]],
   [[la-jerarquia-final-de-bienes]], [[peras-apeiron]]
+- [[los-rivales-(dialogo-dudoso)]], [[sobre-lo-justo-(dialogo-apocrifo)]], [[la-injusticia-como-ignorancia-del-momento-oportuno]]
